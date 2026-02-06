@@ -1,0 +1,341 @@
+\newpage
+\section{Safety Information}\idxManual{Operator Manual!Safety Information section}
+\label{sec:safetyinfo}
+
+\subsection{General Safety Rules}
+\noindent
+This section provides essential safety information that \textbf{must be read and understood before 
+operating the Vacuum Wing Lifter (VWL)}\index{Vacuum Wing Lifter (VWL)}.  
+Failure to comply with these instructions can result in \textbf{serious injury, fatality, or 
+significant damage to aircraft components}.  
+Always observe the warnings, prohibitions, and mandatory actions given in this manual\idxManual{Operator Manual}.
+
+\begin{itemize}
+  \item The VWL\index{Vacuum Wing Lifter (VWL)} shall only be used for lifting A321 aircraft wings as described in this manual.
+  \item \textbf{Do not exceed the rated \gls{wll}.}\index{WLL (Working Load Limit)} Exceeding the load limit may lead to catastrophic structural failure.
+  \item Never modify, bypass, or disable any safety device (guards or alarms)\index{Safety devices}. Non-compliance can result in serious injury or death.
+  \item Do not stand or pass under a suspended load at any time\idxSafetyMessage{DANGER}. Loads may fall without warning.
+  \item Lifting of persons is strictly prohibited\idxStandard{LOLER Reg. 5}. This equipment is not designed or certified for man-riding applications.
+  \item Only trained and authorised personnel\idxRole{Operator} who have completed VWL operator training\index{Training requirements}, 
+        including pre-use inspection and emergency procedures\idxControl{Emergency Procedures}, may operate this equipment.
+\end{itemize}
+
+% ============================
+\subsection{Residual Risks}\idxManual{Operator Manual!Residual risks}
+The VWL\index{Vacuum Wing Lifter (VWL)} has been designed and verified in accordance with the 
+\gls{smsr}\idxStandard{SMSR (Supply of Machinery Safety Regulations)} and 
+BS EN 13155 \cite{bsen13155}\idxStandard{BS EN 13155}.  
+All practicable protective measures have been applied. However, some hazards cannot be fully 
+eliminated and remain as \textbf{residual risks}.  
+Operators must understand these risks and follow all safety procedures in this manual\idxManual{Operator Manual}.
+
+\vspace{0.5em}
+\begin{dangerbox}
+\textbf{Falling load}\idxSafetyMessage{DANGER} — Although the VWL uses redundant 
+dual vacuum systems\idxComponent{Vacuum system}, total loss of vacuum or severe mechanical failure 
+could still result in load detachment and falling.  
+This may cause \textbf{severe injury or fatality}.
+\end{dangerbox}
+\begin{warningbox}
+\textbf{Pressurised vacuum tanks}\idxSafetyMessage{WARNING}\idxComponent{Vacuum tank}\idxSafety{Pressurised equipment}
+
+The VWL incorporates two vacuum reservoirs that operate as \textbf{pressurised vessels}.  
+Although protected by design and non-user-serviceable, the following residual hazards remain:
+
+\begin{itemize}[noitemsep,topsep=2pt]
+    \item \textbf{Hot surfaces:} Tanks may become warm during sustained operation. Avoid contact to prevent burns.
+          \idxSafety{Hot surfaces}
+    \item \textbf{Ventilation obstruction:} Do not cover or block ventilation spaces around the tanks or mounting structure.
+          \idxSafety{Ventilation}
+    \item \textbf{Prohibited operator actions:} Never attempt to drain, depressurise, isolate, or adjust any vacuum tank or fitting.
+          \idxSafety{Prohibited actions!Vacuum system}
+    \item \textbf{No modification:} Do not weld, heat, drill, or modify the pressure vessels or their connections.
+    \item \textbf{External stresses:} Prevent impacts, collisions with trolleys or equipment, and crane-induced loads that could deform the vessels.
+\end{itemize}
+
+Servicing, depressurisation, and inspection of the vacuum tanks are maintenance-only activities and must be performed by authorised personnel as referenced in the \emph{Maintenance Manual}\idxManual{Maintenance Manual}.
+\end{warningbox}
+
+\begin{warningbox}
+\textbf{Crushing and entrapment hazards}\idxSafetyMessage{WARNING} exist at the vacuum pads\idxComponent{Vacuum pad}, 
+lifter frame\idxComponent{Lifter frame}, and storage column interfaces\idxComponent{Storage column}.  
+Keep clear of these areas during attachment, lifting, and release operations.
+\end{warningbox}
+
+\begin{warningbox}
+\textbf{Incorrect operation}\idxSafetyMessage{WARNING} — Bypassing checks or alarms, or attempting to 
+lift damaged or unauthorised loads, may create unsafe conditions and lead to system failure.
+\end{warningbox}
+
+\begin{noticebox}
+\textbf{Electrical hazards}\idxSafetyMessage{NOTICE} — normally low, but damaged or improperly handled 
+connectors can present a shock risk.  
+Only trained staff\idxRole{Operator} may connect or disconnect power.
+\end{noticebox}
+
+\begin{noticebox}
+\textbf{Noise exposure}\idxSafetyMessage{NOTICE} — may occur during crane motion and alarm activation.  
+Wear hearing protection if site limits are exceeded\index{PPE requirements}.
+\end{noticebox}
+
+\begin{noticebox}
+\textbf{Optical radiation}\idxSafetyMessage{NOTICE} — laser alignment aids are Class 1 
+(IEC 60825-1)\idxStandard{BS EN 60825-1} but may affect visibility under bright lighting conditions.
+\end{noticebox}
+
+% ============================
+\subsection{Control Measures}\idxManual{Operator Manual!Control measures}
+The following features reduce risk to an acceptable level:
+\begin{itemize}
+  \item Dual redundant vacuum circuits\idxComponent{Vacuum system} with automatic interlocks, 
+        controlled by Safety-Related Control Systems (\gls{srcs}~1–4)\idxControl{SRCS} 
+        validated to \gls{PLd} in accordance with BS~EN~ISO~13849-1:2023~\cite{ENISO13849-1-2023}\idxStandard{BS EN ISO 13849-1}.
+  \item Automatic prevention of vacuum release while a load is suspended.
+  \item Audible and visual alarms\idxComponent{Alarm system} linked to vacuum status for enhanced operator situational awareness.
+  \item Structural design verified for fatigue, buckling, and overload with safety factors $>2$\index{Structural verification}.
+  \item Emergency-stop devices\idxControl{Emergency Stop} and a hold-to-run pendant control\idxControl{Hold-to-run} 
+        enabling immediate operator intervention.
+  \item Ergonomically designed storage columns\idxComponent{Storage column} providing two support heights.
+  \item Mandatory pre-use and periodic inspection checklists\index{Inspection checklists} to maintain system integrity.
+\end{itemize}
+
+% ============================
+\subsection{Foreseeable Misuse}\idxManual{Operator Manual!Foreseeable misuse}
+\label{sec:foreseeable-misuse}
+
+In accordance with BS EN ISO~12100:2010\idxStandard{ISO 12100}, Clause~5.4, the following reasonably
+foreseeable misuse scenarios have been identified for the VWL\index{Vacuum Wing Lifter (VWL)}.  
+These misuse cases do \textbf{not} represent intended use and are strictly prohibited.
+
+\begin{itemize}[noitemsep]
+
+    % ————————————————————————————
+    \item \textbf{Lifting incompatible, unapproved, or unsuitable loads}\idxSafetyMessage{DANGER}, including:
+    \begin{itemize}[noitemsep]
+        \item non--A321 wings or variant assemblies,
+        \item damaged or contaminated components,
+        \item tooling, fixtures, or general loads outside the certified WLL\index{WLL (Working Load Limit)}.
+    \end{itemize}
+    % ————————————————————————————
+    \item \textbf{Attempting to lift the wing before full vacuum is achieved}\idxSafetyMessage{DANGER}.\\  
+    The operator may initiate a lift when the vacuum system has not yet reached the required
+    full-vacuum state. A correct, safe vacuum level is indicated only when \textbf{both Andon
+    lights are green}\idxComponent{Andon light}. Initiating a lift prior to this condition is strictly
+    prohibited, as it may result in partial adhesion, load detachment, or sudden loss of stability.
+
+    % ————————————————————————————
+    \item \textbf{Bypassing or defeating \gls{srcs}}\idxControl{SRCS}, including:
+    \begin{itemize}[noitemsep]
+        \item OK-to-lift logic,
+        \item vacuum disable / release logic,
+        \item low- and critical-pressure alarms,
+        \item UPS-backed vacuum hold functionality\idxComponent{UPS-backed vacuum hold}.
+    \end{itemize}
+
+    % ————————————————————————————
+    \item \textbf{Attempting to operate during known faults or alarms}\idxSafetyMessage{WARNING}, including:
+    \begin{itemize}[noitemsep]
+        \item vacuum or pressure sensor faults\idxComponent{Vacuum sensor},
+        \item \gls{UPS} faults\idxComponent{UPS},
+        \item unexpected vacuum decay.
+    \end{itemize}
+
+    % ————————————————————————————
+    \item \textbf{Introducing unauthorised software changes or cyber-manipulation}\idxStandard{Cybersecurity}, such as:
+    \begin{itemize}[noitemsep]
+        \item modifying vacuum thresholds,
+        \item altering safety PLC logic\idxControl{Safety PLC},
+        \item disabling diagnostics.
+    \end{itemize}
+
+    % ————————————————————————————
+    \item \textbf{Connecting external devices or unmanaged digital equipment}\idxStandard{Cybersecurity}, such as laptops,
+    tablets, wireless modules, memory sticks, or unofficial diagnostic tools.
+
+    % ————————————————————————————
+    \item \textbf{Using the \productShort{} or its storage towers for unintended purposes}\idxComponent{Storage column}, such as:
+    \begin{itemize}[noitemsep]
+        \item supporting load weight on the towers\idxComponent{Storage column},
+        \item climbing or stepping on any structure.
+    \end{itemize}
+
+    % ————————————————————————————
+    \item \textbf{Operating with insufficient visibility, lighting, or line-of-sight}\idxSafetyMessage{WARNING}.
+    \item \textbf{Operating outdoors or in uncontrolled environments}\idxSafetyMessage{WARNING}.
+    \item \textbf{Using the VWL as an autonomous or self-learning system}\idxStandard{AI safety}.
+    \item \textbf{Allowing personnel to stand beneath a suspended load}\idxSafetyMessage{DANGER}.
+\end{itemize}
+
+% ============================
+%\newpage
+\subsection{Personal Protective Equipment (PPE)}\index{PPE requirements}
+The following \gls{ppe}\index{PPE requirements} is mandatory for all personnel operating or 
+working near the VWL\index{Vacuum Wing Lifter (VWL)}.  
+These requirements supplement Airbus site PPE rules\index{Airbus site rules}.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+\rowcolor{blue!15}
+\textbf{PPE} & \textbf{When Required} & \textbf{Pictogram (ISO 7010)} \\
+\midrule
+Safety helmet / bump cap & Always during lifter operation & 
+\includegraphics[height=1cm]{pictograms/ISO_7010_M014.png} \\
+Safety footwear & Always during lifter operation & 
+\includegraphics[height=1cm]{pictograms/ISO_7010_M008.png} \\
+High-visibility clothing & Always in the working area & 
+\includegraphics[height=1cm]{pictograms/ISO_7010_M015.png} \\
+Protective gloves & During inspection or maintenance & 
+\includegraphics[height=1cm]{pictograms/ISO_7010_M009.png} \\
+Hearing protection & If noise levels exceed site limits & 
+\includegraphics[height=1cm]{pictograms/ISO_7010_M003.png} \\
+\bottomrule
+\end{tabular}
+\caption{Required PPE for safe operation of the VWL.}
+\end{table}
+
+\begin{safetybox}
+\mbox{W}earing PPE does \textbf{not replace} safe working practices\idxSafetyMessage{NOTICE}.  
+Operators\idxRole{Operator} must still follow all procedures, keep clear of suspended loads, 
+and observe site rules\index{Airbus site rules}.
+\end{safetybox}
+
+% ============================
+\subsection{Safety Devices and Checks}\idxManual{Operator Manual!Safety devices}
+The VWL includes the following safety systems:
+\begin{itemize}
+  \item \textbf{\gls{estop}} push-button on pendant\idxControl{Emergency Stop}.  
+  \item \textbf{Dual vacuum circuits}\idxComponent{Vacuum system}, each capable of sustaining the full load.  
+  \item \textbf{Audible and visual alarms}\idxComponent{Alarm system} for low vacuum pressure.  
+  \item \textbf{Mechanical guards}\idxComponent{Guarding} on moving parts.
+\end{itemize}
+
+\paragraph{Operator Test Procedure (Before Each Use):}\idxManual{Operator Manual!Pre-use tests}
+\begin{enumerate}
+  \item Press the E-stop button\idxControl{Emergency Stop} — verify that all motion stops immediately.  
+  \item Inspect vacuum gauges and alarms\idxComponent{Vacuum system} — confirm correct response to simulated vacuum loss.  
+  \item Verify warning lights and audible alarms\idxComponent{Alarm system} activate when required.  
+\end{enumerate}
+
+% ============================
+\subsection{Safeguards and Interlocking Functions}\idxManual{Operator Manual!Interlocking functions}
+All fixed guards\idxComponent{Guarding} are secured with mechanical fasteners that require tools for removal.  
+There are no interlocks on guards\idxControl{Guard interlock}, as access to moving parts is not required during normal operation.
+
+\subsection{Interlocks and Control Functions}
+\idxControl{Safety-Related Control System (SRCS)}
+
+Interlocking functions implemented within the safety-related control system (SRCS) ensure the following safety behaviours:
+
+\begin{itemize}
+  \item Vacuum release is \textbf{inhibited while a load is suspended}.
+  \item Activation of the emergency stop\idxControl{Emergency Stop} \textbf{automatically isolates the vacuum supply}.
+  \item Pendant controls are \textbf{hold-to-run}\idxControl{Hold-to-run}; release of the control input immediately terminates motion or vacuum demand.
+\end{itemize}
+
+\subsection{Safeguards (Operator)}
+\idxManual{Operator Manual!Operator safeguards}
+
+Risk reduction is achieved through a combination of engineered control measures within the safety-related control system (SRCS) and operator-dependent administrative controls.
+
+\paragraph{Engineered Safeguards}
+\begin{itemize}
+  \item Interlocked prevention of vacuum release while a load is suspended.
+  \item Automatic isolation of the vacuum supply upon activation of the emergency stop\idxControl{Emergency Stop}.
+  \item Hold-to-run pendant controls\idxControl{Hold-to-run}, requiring continuous operator actuation.
+\end{itemize}
+
+\paragraph{Administrative Safeguards}
+\begin{itemize}
+  \item Operator training and competence requirements.
+  \item Defined operating procedures governing lifting and load handling.
+  \item Continuous operator supervision during lifting operations.
+  \item Visual confirmation of load stability prior to movement.
+\end{itemize}
+
+\noindent All guards\idxComponent{Guarding} shall remain fitted during normal operation. Operators\idxRole{Operator} are prohibited from removing guards or bypassing safety functions or protective devices.
+
+\noindent Inspection, maintenance, and fault rectification shall be performed in accordance with the \emph{Maintenance Manual}\idxManual{Maintenance Manual}.
+% ============================
+\subsection{Operating Restrictions}\idxManual{Operator Manual!Operating restrictions}
+\begin{itemize}
+  \item Do not use in \textbf{dangerous atmospheres}\idxStandard{ATEX} (flammable gases, dust, or explosive environments). 
+        The VWL is not ATEX-certified.
+  \item Do not lift hazardous goods or contaminated components.
+  \item Operate only in designated factory areas using approved crane systems\idxComponent{Crane system}.
+\end{itemize}
+
+% ============================
+\subsection{Emergency Actions}
+\idxManual{Operator Manual!Emergency actions}
+
+\subsubsection{General Emergency Response}
+
+In any emergency condition, operators shall take the following actions without delay:
+
+\begin{itemize}
+  \item \textbf{Press the emergency stop immediately}\idxControl{Emergency Stop}. All hazardous movements shall cease.
+  \item If a load becomes unstable or begins to fall, evacuate the danger zone immediately\idxSafetyMessage{DANGER}.
+  \item Do not attempt to intervene manually with a suspended or unstable load.
+  \item Inform maintenance personnel\idxRole{Maintenance Technician} as soon as it is safe to do so.
+\end{itemize}
+
+\subsubsection{Power Failure During Lifting Operation}
+\idxControl{Emergency Procedures}
+
+In the event of a mains power failure during operation of the vacuum lifter, personnel shall follow the procedure below to ensure load security and restore system functionality without compromising safety.
+
+\paragraph{1. Recognition of Power Failure}
+A power failure may be identified by one or more of the following conditions:
+
+\begin{itemize}
+  \item Crane motion is unavailable and no operator commands are accepted.
+  \item Stack lights and display unit power down.
+  \item A continuous audible horn sounds from the vacuum lifter upon loss of power.
+\end{itemize}
+
+\noindent The audible horn is powered by an \gls{UPS} and is rated to operate for \textgreater{}24~h from full charge.
+
+\noindent Alert surrounding personnel and halt all lifting operations.
+
+\paragraph{2. Load Security Verification}
+\begin{itemize}
+  \item Confirm that vacuum pressure is maintained by observation of the analogue gauges on the +L1+L14 - Pneumatic Enclosure.
+  \item \textbf{Do not attempt to move or release the load until vacuum integrity has been verified.}
+  \item If a pressure drop is observed, prepare to initiate the emergency lowering procedure.
+\end{itemize}
+
+\paragraph{3. Backup Power Recovery}
+\begin{itemize}
+  \item Changeover of the power supply to the backup generator is automatic.
+  \item A key switch is provided for maintenance use to test power changeover functionality.
+  \item Verify stable generator voltage and output.
+  \item Confirm lifter control systems have restarted:
+  \begin{itemize}
+    \item Audible horn has ceased.
+    \item Stack lights and display unit are energised.
+    \item Pendant control is enabled.
+    \item Emergency stop is reset.
+    \item Vacuum pressure indicators show recovery or stable pressure maintained by the pumps.
+  \end{itemize}
+\end{itemize}
+
+\paragraph{4. Securing the Operation}
+\begin{itemize}
+  \item Once full functionality is restored, lower the load in a controlled manner onto a stable support.
+  \item Apply lockout--tagout (LOTO)\idxControl{Lockout--Tagout} to prevent further lifting operations.
+  \item Record the event and report to maintenance or responsible engineering personnel.
+\end{itemize}
+
+\noindent Normal operation may only resume once mains power stability has been confirmed and the lockout--tagout has been formally removed.
+
+% ============================
+%  Section Requirements:
+% Describe safety symbols, signal words, pictograms and their meaning. — UKCA 1.7.1; 1.7.4; ISO 3864; ISO 7010
+% Summarise major residual risks (crushing, falling loads, vacuum loss, electrical hazards). — UKCA 1.0.1; 1.7.4.2(f)
+% Define mandatory PPE and exclusion zones during lifting operations. — LOLER Reg. 8; Airbus EHS
+% Include warnings on prohibited uses (lifting people, side pulls, shock loading). — EN 13155 §5.1; UKCA Annex 4 (lifting)
+% Include emergency behaviour (E-stop, power loss, vacuum alarm response). — EN 13155 §7; EN 60204-1 §10.7
+% Cross-reference detailed procedures in operation and emergency sections. — IEC/IEEE 82079-1 structuring
+% ============================

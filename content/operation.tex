@@ -1,0 +1,256 @@
+\newpage
+\section{Operation}\idxManual{Operator Manual!Operation section}
+\label{sec:operation}
+
+This section provides operators\idxRole{Operator} with the required procedures, limitations, and restrictions
+for safe and effective use of the Vacuum Wing Lifter (VWL)\index{Vacuum Wing Lifter (VWL)}.
+Only trained and competent personnel authorised by the employer may operate the VWL.
+
+% ---------------------------------------------------------------------------
+\subsection{Pre-Use Checks}\idxManual{Operator Manual!Operation section!Pre-use checks}
+\label{subsec:preuse}
+
+Before every lifting operation, the operator\idxRole{Operator} shall complete the following checks
+\textbf{in the order stated}. The lift shall not proceed unless all checks are satisfactory.
+
+% ---------------------------------------------------------------------------
+\subsubsection*{Crane and Power Availability}
+
+\begin{enumerate}
+  \item Turn on the overhead crane\idxComponent{Crane system}.
+  \item Verify that crane pre-use checks have been completed.
+        If not, perform crane pre-use checks in accordance with site procedures.
+  \item Lower both crane hooks to the Vacuum Wing Lifter (VWL)\idxComponent{Vacuum Wing Lifter (VWL)}.
+  \item Connect power cable~1\idxComponent{Power cable}.
+  \item Connect power cable~2\idxComponent{Power cable}.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\subsubsection*{Vacuum Lifter System Readiness}
+
+\begin{enumerate}
+  \item Turn the UPS Enable key\idxControl{UPS Enable key} to \textbf{ON}.
+  \item Enable the crane pendant and release the VWL from emergency stop\idxControl{Emergency Stop}.
+  \item Confirm the VWL system status:
+    \begin{itemize}
+      \item Display indicates \textbf{``Ready to Begin''}, or
+      \item Display clearly identifies the reason(s) preventing readiness.
+    \end{itemize}
+  \item Ensure the UPS Enable key is \textbf{not} in the OFF position.
+  \item Check for active system errors (red indications) and clear faults where permitted.
+  \item Verify UPS charge level is sufficient for the intended operation.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\subsubsection*{Lifting Equipment and Vacuum System Inspection}
+
+\begin{enumerate}
+  \item Inspect slings and shackles\idxComponent{Lifting sling}\idxComponent{Shackle} for damage, wear,
+        deformation, or missing certification.
+  \item Connect slings to the crane hooks.
+  \item Raise the VWL from the lower stand position to the upper inspection height using the crane.
+  \item Inspect all vacuum pads\idxComponent{Vacuum pad} for cuts, cracks, contamination, or missing seals\idxComponent{Vacuum pad seal}.
+  \item Verify that all vacuum hoses\idxComponent{Vacuum hose} and connectors\idxComponent{Vacuum connector}
+        are correctly fitted, undamaged, and free from visible leaks.
+  \item Visually inspect vacuum tanks (Circuit~A and Circuit~B)\idxComponent{Vacuum tank} and associated pipework
+        for signs of damage, deformation, corrosion, or loose fixings.
+  \item Power the vacuum generators\idxComponent{Vacuum pump} and confirm both vacuum circuits\idxComponent{Vacuum circuit}
+        reach normal standby vacuum level.
+  \item Confirm all vacuum gauges\idxComponent{Vacuum gauge} and indicators are within the defined safe operating band
+        and that vacuum alarms\idxComponent{Alarm system} are inactive.
+  \item Test the acoustic alarm using the approved site method and confirm approximately
+        \SI{75}{dB(A)} at the operator position.
+  \item Test the emergency-stop function and confirm all hazardous motion ceases immediately.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\subsubsection*{Wing and Trolley Readiness}
+
+\begin{enumerate}
+  \item Verify the wing top surface is free from foreign object debris (FOD).
+  \item Identify the wing orientation (PORT / STBD).
+  \item Confirm no missing or protruding fasteners are present on the wing surface.
+  \item Confirm the transport trolley to be loaded is present, correctly located, and ready to receive the wing.
+\end{enumerate}
+
+\begin{safetybox}
+All pre-use checks shall be completed and confirmed satisfactory before lifting.
+Failure to verify crane readiness, vacuum system integrity, or wing condition
+may result in uncontrolled load release, equipment damage, or serious injury.
+\idxSafetyMessage{SAFETY INSTRUCTION}
+\end{safetybox}
+% ---------------------------------------------------------------------------
+\subsection{Normal Operating Procedure}\idxManual{Operator Manual!Operation section!Normal operation}
+\label{subsec:normaloperation}
+
+\subsubsection{Positioning and Alignment}
+\begin{enumerate}
+  \item Move and position the VWL over the wing using the overhead crane\idxComponent{Crane system}.
+        Observe the display for the status of crane inhibiting switches (interlocks).
+  \item Enable the alignment lasers\idxComponent{Alignment lasers}.
+  \item Check relative position of the inboard/outboard ends of the VWL to the wing.
+  \item Lower the VWL close to the wing surface using the crane.
+  \item Fine-align the VWL to the wing using the lasers (two-person verification where required).
+\end{enumerate}
+
+\subsubsection{Contact and Vacuum Charge}
+\begin{enumerate}
+  \item Lower the VWL onto the wing until sufficient load is imparted on the trolley.
+        The crane will stop automatically when the load threshold is achieved.
+  \item Confirm the display indicates \textbf{``Ready to Charge''} when the correct set of inhibiting switches are triggered.
+  \item Perform fine alignment of the VWL to the wing at contact (two-person verification where required).
+  \item Command \textbf{Charge} to start the vacuum cycle.
+        The charge command is only enabled when the VWL detects sufficient trolley load.
+  \item Monitor the charge cycle:
+    \begin{itemize}
+      \item vacuum pumps start and generate vacuum;
+      \item stack lights indicate vacuum pressure level for each circuit;
+      \item display indicates cycle progress and remaining time;
+      \item typical charge time is approximately \SI{180}{s};
+      \item an automatic leak check is performed.
+    \end{itemize}
+  \item Proceed only when green pressure levels are indicated and the display shows \textbf{``Ready to Lift / Vent''}.
+  \item Verify analogue vacuum gauges are within the green band.
+\end{enumerate}
+
+\subsubsection{Lift and Transfer}
+\begin{enumerate}
+  \item Lift the wing using the crane, maintaining controlled speed and height.
+        Observe the display for crane inhibiting switch status.
+  \item During lift, vacuum pumps may start intermittently to maintain vacuum pressure.
+  \item Interpret alarm indications as follows:
+    \begin{itemize}
+      \item \textbf{Amber}: vacuum pressure below ideal; intermittent klaxon.
+      \item \textbf{Red}: vacuum pressure critical; continuous klaxon.
+      \item \textbf{Power loss}: separate klaxon.
+    \end{itemize}
+  \item Move the crane to position the wing over the transport trolley.
+  \item Align geo beams with the transport trolley (two-person verification where required).
+  \item Lower the wing onto the trolley until sufficient load is imparted and the crane stops.
+  \item Confirm the display indicates \textbf{``Ready to Lift / Vent''} when the correct switches are triggered.
+  \item Operators shall visually confirm the wing is fully supported/imparted to the trolley (two-person verification where required).
+\end{enumerate}
+
+\subsubsection{Vent and Release}
+\begin{enumerate}
+  \item Command \textbf{Vent} to release vacuum to atmosphere.
+        The vent command is only enabled when sufficient load is detected on the trolley.
+  \item Monitor venting:
+    \begin{itemize}
+      \item vent valves release vacuum pressure to atmosphere;
+      \item stack lights indicate vacuum pressure reduction;
+      \item display shows progress and remaining time.
+    \end{itemize}
+  \item When complete, confirm the display indicates \textbf{``Ready to Charge''}.
+  \item Raise the VWL clear of the wing using the crane.
+  \item Confirm on analogue gauges that vacuum pressure has equalised to atmosphere before moving away.
+\end{enumerate}
+
+\subsubsection{Post-Use Stow and Power-Down}
+\begin{enumerate}
+  \item Return and lower the VWL onto storage towers.
+  \item Remove slings from hooks and store.
+  \item Press and stow the crane pendant emergency stop\idxControl{Emergency Stop}.
+  \item Turn UPS Enable key OFF\idxControl{UPS Enable key}.
+  \item Unplug power cable 2, then unplug power cable 1.
+\end{enumerate}
+
+\begin{warningbox}
+\mbox{N}ever lift or transport the wing until both vacuum circuits indicate safe pressure.  
+Partial vacuum will cause sudden detachment.
+\idxSafetyMessage{WARNING}
+\end{warningbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Load Limits and Approved Loads}\idxManual{Operator Manual!Operation section!Load limits}
+\label{subsec:loadlimits}
+\begin{itemize}
+  \item \textbf{Maximum WLL:} \SI{5146}{kg}.\index{WLL (Working Load Limit)}  
+  \item Lift only Airbus A321 wings or approved components per load schedule\idxManual{Load schedule}.  
+  \item Surfaces must be sealed, smooth, clean, and non-porous.  
+  \item Do not lift porous, oily, hot, or freshly painted surfaces.
+\end{itemize}
+
+\begin{dangerbox}
+\mbox{N}ever exceed the WLL or lift non-approved loads.  
+Overloading or insufficient surface contact will cause catastrophic failure.
+\idxSafetyMessage{DANGER}
+\end{dangerbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Operating Restrictions}\idxManual{Operator Manual!Operation section!Operating restrictions}
+\label{subsec:restrictions}
+\begin{itemize}
+  \item Do not operate in explosive, corrosive, or ATEX-classified zones\idxStandard{ATEX}.  
+  \item Do not use outdoors or in wind speeds exceeding \SI{5}{\metre\per\second}.  
+  \item Do not lift above or allow personnel beneath a suspended load\idxSafetyMessage{DANGER}.  
+  \item Do not override alarms\idxComponent{Alarm system} or disable interlocks\idxControl{Interlock}.
+\end{itemize}
+
+\begin{dangerbox}
+\mbox{P}ersonnel must never stand beneath or near a suspended wing.  
+If the load detaches, fatal injury will occur.
+\idxSafetyMessage{DANGER}
+\end{dangerbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Quick-Reference Instructions and Labels}\idxManual{Operator Manual!Operation section!Reference labels}
+\label{subsec:labels}
+\begin{itemize}
+  \item Follow the quick-instruction label\idxManual{On-product instructions} fitted to the beam\idxComponent{Main beam}.  
+  \item Ensure all safety pictograms\idxManual{Safety pictograms} (“no-riding,” PPE\idxManual{PPE requirements}, prohibition, warning) 
+        are present and legible.  
+  \item Replace any damaged labels immediately — see Annex \ref{ann:labelcatalogue}\idxManual{Operator Manual!Annexes}.
+\end{itemize}
+
+\begin{noticebox}
+\mbox{A}ll operators must read and follow the on-product quick instructions before use.  
+Refer to Annex \ref{ann:labelcatalogue} for label meanings.
+\idxSafetyMessage{NOTICE}
+\end{noticebox}
+
+% ---------------------------------------------------------------------------
+\subsection{Post-Operation and Secure Storage}\idxManual{Operator Manual!Operation section!Post-operation and storage}
+\label{subsec:securestorage}
+
+After use, the VWL must be returned to its anchored storage towers\idxComponent{Storage tower}.
+
+\begin{enumerate}
+  \item Move the VWL above the storage towers using the crane\idxComponent{Crane system}.  
+  \item Lower the beam into the supports until fully seated\idxComponent{Main beam seating}.  
+  \item Disconnect electrical supply using the main isolator\idxComponent{Main isolator} and stow the pendant\idxControl{Pendant}.  
+  \item Fit protective pad covers\idxComponent{Vacuum pad cover} to prevent dust and deformation.
+\end{enumerate}
+
+\begin{safetybox}
+\mbox{T}he VWL must always be stored in the anchored towers when not in use.  
+Improper storage may cause instability or pad contamination.
+\idxSafetyMessage{SAFETY INSTRUCTION}
+\end{safetybox}
+
+
+% ---------------------------------------------------------------------------
+% Section Compliance Notes:
+% - EN 13155 §7.1.1(m–n): Operating procedures, restrictions, and residual risks.
+% - UK SMSR 1.7.4.2(r–t): Instructions for use, behaviour, and shutdown.
+% - BS EN 60204-1 §17.8: Isolation after operation.
+% ---------------------------------------------------------------------------
+
+
+% ============================
+% Pre-use checks (vacuum level; hoses/connections; pad condition; holding time; alarm logic). — EN 13155 7.1.2.2(a–e)
+% Normal operating procedure (approach, set, lift, move, place, release; load distribution rules). — UKCA 1.7.4.2(f); EN 13155 7.1.1(f)
+% Load limits & prohibited loads (porous, hot, oily as applicable). — EN 13155 7.1.1(d),(l)
+% Operating restrictions (special atmospheres; working above persons; wind if relevant). — EN 13155 7.1.1(k),(m)
+% Quick instructions / labels reproduced. — UKCA 1.7.4.2(k)
+% When not in use: secure/isolate/park per design.
+% ============================
+% ============================
+%  Section Requirements:
+% Provide step-by-step procedure for attaching VWL to crane, connecting power, and preparing for lift. — UKCA 1.7.4.2(d–f); EN 13155
+% Define full lifting sequence for a wing: pad positioning, vacuum build, safety checks, lifting, travel, set-down. — EN 13155 §7.2.1; LOLER Reg. 8
+% Include explicit checks for vacuum threshold, indicator states, alarms, and interlocks before lifting. — EN 13155 Annex B
+% Specify permitted motions (travel speeds, no side pulling, no lifting over unauthorised persons). — LOLER ACOP; UKCA 1.3.1
+% Detail operator communication and signalling (banksman, radio, hand signals) where applicable. — LOLER Reg. 8; Airbus factory rules
+% Include “what to do if…” for common abnormal conditions (minor alarm, pad contamination, partial vacuum loss). — IEC/IEEE 82079-1 operational faults
+% ============================

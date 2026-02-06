@@ -1,0 +1,166 @@
+\newpage
+\section{Components \& Identification}\idxManual{Operator Manual!Components and identification}
+\label{sec:components}
+
+This section identifies the principal components of the Vacuum Wing Lifter (VWL)\index{Vacuum Wing Lifter (VWL)} 
+and summarises their functions, operator indications, and key cautions.  
+Each item is ballooned on the General Arrangement drawing (see Annex~A)\idxManual{Operator Manual!Annexes}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{images/VAC_LIFTER_ISO_BW_BALLOONS.png}
+  \caption{Vacuum Wing Lifter – Principal Components}\index{Vacuum Wing Lifter (VWL)!Principal components}
+  \label{fig:vwl_overview}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Principal Components Identification}\idxComponent{Component identification}
+\begin{tabular}{|p{0.6cm}|p{6.0cm}|p{0.6cm}|p{6.0cm}|}
+\hline
+\rowcolor{blue!15}
+\textbf{No.} & \textbf{Component Description} & \textbf{No.} & \textbf{Component Description} \\
+\hline
+1 & Main Beam\idxComponent{Main beam} & 8 & Vacuum Pump (Circuit~A/B)\idxComponent{Vacuum pump} \\
+\hline
+2 & Vacuum Cup Assembly\idxComponent{Vacuum cup assembly} & 9 & Inboard Alignment Laser\idxComponent{Alignment laser} \\
+\hline
+3 & Inboard Lifting Point\idxComponent{Lifting point} & 10 & Outboard Lifting Point\idxComponent{Lifting point} \\
+\hline
+4 & Power \& Control Cabinet\idxComponent{Power and control cabinet} & 11 & Control Pendant (hold-to-run, E-stop)\idxControl{Pendant}\idxControl{Hold-to-run}\idxControl{Emergency Stop} \\
+\hline
+5 & Inboard Landing Pin\idxComponent{Landing pin} & 12 & Inboard Power Connector\idxComponent{Power connector} \\
+\hline
+6 & Vacuum Tank (Circuit~A/B)\idxComponent{Vacuum tank} & 13 & Outboard Landing Pin\idxComponent{Landing pin} \\
+\hline
+7 & Pneumatic Manifold Cabinet\idxComponent{Pneumatic manifold} & 14 & Outboard Power Connector\idxComponent{Power connector} \\
+\hline
+\end{tabular}
+\end{table}
+
+% ============================
+\subsection{Main Beam}\idxComponent{Main beam}
+Primary load-bearing member supporting cups, cabinets, and lifting points.  
+Provides stiffness to maintain pad alignment under the rated WLL\index{WLL (Working Load Limit)}.  
+\textbf{Operator note:} Do not attach slings or shackles to any point other than the marked lifting points\idxComponent{Lifting point}.
+
+% ============================
+\subsection{Vacuum Cup Assemblies}\idxComponent{Vacuum cup assembly}
+Direct interface to the wing surface\idxComponent{Vacuum pad}.  
+Cups are arranged into two independent circuits (A/B)\idxComponent{Vacuum circuit}, each capable of sustaining the full WLL\index{WLL (Working Load Limit)}.  
+\textbf{Operator indications:} Pad contact is visual; vacuum status is shown on gauges and indicator lights\idxComponent{Vacuum gauge}\idxComponent{Indicator lights}.  
+\textbf{Caution:} Ensure pad faces are clean and undamaged before engagement\idxSafetyMessage{CAUTION}.  
+Do not touch pads during lowering.
+
+% ============================
+\subsection{Inboard \& Outboard Lifting Points (3, 10)}\idxComponent{Lifting point}
+Rated attachment points for the crane slings or shackles\idxComponent{Lifting sling}.  
+Locations are optimised for a level lift. \newline 
+\textbf{Operator note:} Use only certified lifting accessories with visible WLL markings\index{WLL (Working Load Limit)}; 
+verify correct sling angles in accordance with the lift plan\idxManual{Lift plan}.
+
+% ============================
+\subsection{Power \& Control Cabinet}\idxComponent{Power and control cabinet}\idxStandard{BS EN 60204-1}
+Contains the electrical supply equipment, controls, and protective devices\idxComponent{Electrical system}.  
+The main isolator\idxComponent{Main isolator} is located on the cabinet door.  
+\textbf{Operator note:} Normal access is \emph{not} required for operation.  
+If a fault indicator persists, stop and inform maintenance\idxRole{Maintenance Technician}.
+
+% ============================
+\subsection{Landing Pins \& Storage Towers (5, 13)}\idxComponent{Landing pin}\idxComponent{Storage tower}
+Provide positive seating when the VWL is parked on anchored storage towers.  
+\textbf{Operator indications:} Visual seating markers\idxComponent{Seating indicator} show when the VWL is “fully seated”.  
+\textbf{Caution:} Only lower or raise into/out of towers using the crane\idxComponent{Crane system}; keep clear of pinch zones around landing pins and tower interfaces\idxSafetyMessage{CAUTION}.
+
+% ============================
+\subsection{Vacuum Tanks (Circuit A/B)}%
+  \idxComponent{Vacuum tank}%
+  \idxComponent{Vacuum reservoir}%
+  \idxComponent{Vacuum circuit!Circuit A}%
+  \idxComponent{Vacuum circuit!Circuit B}%
+The Vacuum Lifter uses two independent vacuum reservoirs (Circuit~A and Circuit~B) to stabilise system vacuum and maintain hold-time during transient events (e.g.\ power loss or brief loss of supply).  
+
+\textbf{Operator requirements:}
+\begin{itemize}[noitemsep]
+    \item Gauges or indicators for both tanks%
+      \idxComponent{Vacuum gauge}%
+      \idxFunction{Pre-use check!Vacuum system}%
+      must show values within the \textbf{safe operating zone} before any lift is started.
+    \item If either gauge is not indicating, fluctuating abnormally, or shows a fault state on the HMI, \textbf{stop immediately and do not lift the wing}.%
+      \idxSafety{Vacuum loss / dropped load}%
+    \item Tanks, connections, and relief devices are part of certified pressurised equipment.%
+      \idxSafety{Pressurised equipment}%
+      Operators shall \textbf{not isolate, valve-off, disconnect, cover, or modify} any component of the vacuum tanks or their pipework.
+    \item If damage, leakage, unusual noise, or visible deformation is observed, \textbf{cease operation and report to maintenance}.%
+      \idxManual{Maintenance Manual}%
+\end{itemize}
+
+\begin{warningbox}
+
+\\ \textbf{WARNING --- Pressurised vacuum reservoirs.}
+Do not attempt to drain, depressurise, service, weld, or otherwise modify any vacuum tank or its connections.  
+All inspection and servicing tasks are defined in the \emph{Maintenance Manual}; they may only be performed by trained maintenance personnel.
+\end{warningbox}
+\idxSafety{Prohibited actions!Vacuum tanks}%
+
+% ============================
+\subsection{Pneumatic Manifold Cabinet}\idxComponent{Pneumatic manifold}
+Houses filters, non-return valves, isolation valves\idxComponent{Valve}, and silencers distributing vacuum to circuits~A and~B\idxComponent{Vacuum circuit}.  
+\textbf{Operator note:} Valves must remain in RUN positions during operation. Do not change valve positions unless instructed by an approved procedure\idxManual{Operator Manual!Procedures}.
+
+% ============================
+\subsection{Vacuum Pumps (Circuit A/B)}\idxComponent{Vacuum pump}
+Provide vacuum generation for each circuit.  
+\textbf{Operator indications:} Circuit status via lights/HMI\idxComponent{HMI}; audible alarm on low vacuum\idxComponent{Alarm system}.  
+\textbf{Caution:} If a vacuum alarm activates, \emph{lower the load immediately}\idxSafetyMessage{CAUTION}.
+
+% ============================
+\subsection{Inboard Alignment Laser}\idxComponent{Alignment laser}\idxStandard{BS EN 60825-1}
+Low-power alignment aid projecting a reference line to help position the cups over the wing datum.  
+\textbf{Class:} Class~1 for normal use.  
+\textbf{Operator note:} Do not rely on the laser alone—confirm pad location and wing datum visually.
+
+% ============================
+\subsection{Control Pendant (Hold-to-Run, E-stop)}\idxControl{Pendant}\idxControl{Hold-to-run}\idxControl{Emergency Stop}
+Wired pendant providing hold-to-run control of vacuum/release and an emergency-stop pushbutton.  
+\textbf{Operator indications:} Circuit~A/B lights\idxComponent{Circuit indicator}, alarm buzzer\idxComponent{Alarm system}, and E-stop mushroom (twist reset)\idxControl{Emergency Stop}.  
+\textbf{Operator checks (before use):} E-stop test\idxControl{Emergency Stop}, vacuum build test\idxComponent{Vacuum system}, and alarm test\idxComponent{Alarm system} 
+(see Section~\ref{sec:operation})\idxManual{Operator Manual!Operation section}.
+
+% ============================
+\subsection{Power Connectors (Inboard/Outboard)}\idxComponent{Power connector}
+Quick-disconnect power interfaces positioned to minimise strain and snagging during rigging.  
+\textbf{Operator note:} Confirm positive latch engagement and effective strain relief; keep cables clear of travel paths and sharp edges.
+
+% ============================
+\subsection{Operator Warnings and Prohibited Actions}\idxManual{Operator Manual!Warnings}\label{subsec:operator_warnings}
+The following actions are strictly prohibited during operation of the Vacuum Wing Lifter (VWL)\index{Vacuum Wing Lifter (VWL)}.  
+Each warning represents a residual risk that cannot be fully eliminated.
+
+\begin{dangerbox}
+\mbox{N}ever stand or pass beneath a suspended load\idxSafetyMessage{DANGER}.  
+Unexpected loss of vacuum or structural failure could result in fatal injury.
+\end{dangerbox}
+
+\begin{warningbox}
+\mbox{D}o not alter valve positions, open control cabinets, or adjust sensors\idxSafetyMessage{WARNING}.  
+Only authorised maintenance personnel\idxRole{Maintenance Technician} may perform these actions.
+\end{warningbox}
+
+\begin{warningbox}
+\mbox{D}o not lift the load until \textbf{both} vacuum circuits\idxComponent{Vacuum circuit} indicate safe operating pressure.  
+If either circuit fails to reach the safe zone, stop and investigate before lifting.
+\end{warningbox}
+
+\begin{warningbox}
+\mbox{D}o not use unmarked, uncertified, or damaged lifting accessories\idxSafetyMessage{WARNING}.  
+All slings and shackles must display their WLL markings\index{WLL (Working Load Limit)}.
+\end{warningbox}
+
+
+% ============================
+% Notes for editors (not printed content):
+% - Keep detailed parts lists, pad BOMs, torque values, and service procedures out of the Operator Manual (move to Maintenance Manual PDF-2013426).
+% - Clause anchors included as comments to support conformity mapping without cluttering operator-facing text.
+% ============================

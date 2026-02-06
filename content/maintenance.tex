@@ -1,0 +1,279 @@
+\newpage
+\section{Maintenance}
+\label{sec:maintenance}
+This section defines the maintenance requirements for the Vacuum Wing Lifter (VWL) using an Airbus-style task card structure.  
+It applies to all preventive, corrective, and specialist maintenance activities.
+
+All maintenance shall be carried out by trained, competent, and authorised personnel using original or equivalent spares approved by Electroimpact or Airbus.  
+All maintenance actions must be recorded in the maintenance logbook provided in Annex~D.  
+
+% ============================
+\subsection{Maintenance Approach}\label{subsec:maintenanceapproach}
+The VWL maintenance concept is based on the following categories:
+\begin{itemize}
+  \item \textbf{\gls{am}:} daily operator checks and cleaning.  
+  \item \textbf{\gls{ppm}:} scheduled preventive inspections at fixed intervals. 
+  \item \textbf{\gls{cm}:} actions following an identified fault, damage, or component failure.  
+  \item \textbf{\gls{cbm}:} maintenance triggered by monitoring results (e.g. pad wear, hold-time trend).  
+  \item \textbf{Specialist:} work requiring \gls{oem} or Airbus support (e.g. structural repair, WLL re-certification).  
+\end{itemize}
+
+\subsection{Autonomous Maintenance (\gls{am})}
+\label{subsec:autonomousmaintenance}
+Operators shall perform the following checks before every shift or prior to first use each day:  
+\begin{itemize}
+  \item Inspect vacuum pads for wear, cuts, cracks, or contamination.  
+  \item Wipe pad faces with a clean, lint-free cloth if contaminated.  
+  \item Check visible hoses for kinks, abrasion, or leaks.  
+  \item Verify that alarm lights and the acoustic alarm activate during the pre-use test.  
+\end{itemize}
+
+\textbf{Frequency:} Daily (pre-use) \hspace{1cm} \textbf{Typical duration:} 15 minutes  
+
+\begin{safetybox}
+\mbox{O}perators must report any defect immediately and withdraw the VWL from service until checked by maintenance.  
+Do not operate the lifter with defective pads, hoses, alarms, or labels.
+\end{safetybox}
+
+\subsection{Planned Preventive Maintenance (\gls{ppm})}
+\label{subsec:PlannedPreventiveMaintenance}
+Planned preventive maintenance shall be carried out at the following minimum intervals (see Maintenance Schedule in Section~\ref{sec:maintenanceschedule} for detailed tasks):
+\begin{itemize}
+  \item \textbf{Monthly:} vacuum hold-time test, gauge comparison check, tower anchorage bolt inspection (safety-critical).  
+  \item \textbf{Quarterly:} full hose and manifold inspection, pendant function test, fastener torque inspection.  
+  \item \textbf{Annually:} thorough inspection of vacuum circuits, pad replacement if worn, electrical insulation and earth continuity test.  
+\end{itemize}
+
+\begin{warningbox}
+\mbox{M}aintenance involving electrical work or access to live parts must follow the Lock-Out Tag-Out (\gls{loto}) procedure in Section~\ref{sec:loto}.  
+Failure to isolate may result in electric shock or electrocution.
+\end{warningbox}
+
+\subsection{Corrective Maintenance (\gls{cm})}\label{subsec:correctivemaintenance}
+Corrective maintenance includes the replacement or repair of defective pads, hoses, alarms, gauges, or electrical components identified during use or inspection.  
+\begin{itemize}
+  \item Use only original or equivalent spares approved by Electroimpact or Airbus.  
+  \item Perform leak tests, functional tests, or hold-time tests as applicable after repair.  
+  \item Record all CM actions in the maintenance logbook, including date, component, fault description, and sign-off.  
+\end{itemize}
+
+\subsection{Condition-Based Maintenance (\gls{cbm})}\label{subsec:cbm}
+Condition-based maintenance tasks are triggered by monitoring results or trends, for example:
+\begin{itemize}
+  \item Vacuum pad thickness approaching or below the Airbus minimum wear limit.  
+  \item Repeated alarm faults logged by the control system.  
+  \item Vacuum hold-time dropping below \SI{5}{minutes} during monthly tests.  
+\end{itemize}
+CBM tasks are listed in the Maintenance Schedule (Section~\ref{sec:maintenanceschedule}).
+
+\subsection{Specialist Maintenance}\label{subsec:specialistmaintenance}
+Specialist maintenance tasks requiring OEM, Airbus, or suitably qualified third-party support include:  
+\begin{itemize}
+  \item Structural weld repair or modification of load-bearing components.  
+  \item Replacement or major overhaul of vacuum generators.  
+  \item Re-certification of WLL following significant repair or modification.  
+\end{itemize}
+
+\begin{dangerbox}
+\mbox{D}o not attempt weld repairs, structural modifications, or WLL changes on site.  
+Unauthorised repair may compromise structural integrity and cause catastrophic failure.
+\end{dangerbox}
+
+\subsection{Safe Isolation (LOTO)}\label{sec:loto}
+Before carrying out electrical or pneumatic work, perform Safe Isolation in accordance with site rules:
+\begin{enumerate}
+  \item Switch off the main isolator and apply a suitable lock-out device.  
+  \item Attach a danger tag with the person’s name, date, and work details.  
+  \item Verify isolation using an appropriate test meter or test procedure.  
+  \item Release isolation only after all work is complete, tools and \gls{fod} are removed, and the area is confirmed safe.  
+\end{enumerate}
+
+\subsection{Repair Instructions and Precautions}\label{subsec:repair}
+When replacing or adjusting components:
+\begin{itemize}
+  \item Use the manufacturer’s torque and alignment specifications and calibrated tools.  
+  \item Inspect adjacent hoses, fittings, and cables after component replacement.  
+  \item Restore all guards, covers, and labels before returning the VWL to service.  
+  \item Clean the work area and remove all \gls{fod}.  
+\end{itemize}
+
+\subsection{Vacuum-Specific Periodic Tasks}\label{subsec:vacuumspecific}
+Vacuum system health is critical to safe operation. At a minimum:
+\begin{itemize}
+  \item Pad inspection and cleaning — daily (see \gls{am}).  
+  \item Hose and manifold leak checks — monthly.  
+  \item Vacuum hold-time test — monthly.  
+  \item Alarm calibration and test — quarterly.  
+\end{itemize}
+
+\subsection{LOLER Thorough Examination}\label{subsec:LOLER}
+The VWL must undergo Thorough Examination in accordance with LOLER Regulation~9:  
+\begin{itemize}
+  \item \textbf{Interval:} at least every six months, or more frequently if required by site policy or risk assessment.  
+  \item \textbf{Scope:} full inspection of lifting beam, vacuum pads, hoses, alarms, labels, WLL markings, and lifting accessories.  
+  \item \textbf{Record:} inspection findings, WLL, and accessory IDs shall be documented in a Thorough Examination report and retained with the VWL records.  
+\end{itemize}
+
+\begin{safetybox}
+\mbox{T}he VWL must not be used unless a current LOLER Thorough Examination certificate is available and valid for the equipment.
+\end{safetybox}
+
+\subsection{Maintenance Records}\label{subsec:maintenancerecords}
+All maintenance actions must be recorded in the maintenance logbook (see Annex~D).  
+Each entry shall include:  
+\begin{itemize}
+  \item Date and time of task.  
+  \item Maintenance category (AM, PPM, CM, CBM, Specialist).  
+  \item Task description and component reference or ID.  
+  \item Technician name and signature.  
+\end{itemize}
+
+\newpage
+% ============================
+\section{Maintenance Schedule}\label{sec:maintenanceschedule}
+This section provides tabulated maintenance tasks by category and interval.  
+It should be used together with Section~\ref{sec:maintenance} (Maintenance) and the maintenance logbook in Annex~D.
+
+% ============================
+\subsection{Autonomous Maintenance (\gls{am})}
+Daily operator checks and cleaning.
+
+\begin{longtable}{p{0.45\linewidth} p{0.2\linewidth} p{0.35\linewidth}}
+\toprule
+\textbf{Task} & \textbf{Interval} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{Interval} & \textbf{Notes} \\
+\midrule
+\endhead
+Inspect vacuum pads for wear, cracks, contamination & Daily (pre-use) & Withdraw from service if defect found; record in logbook \\
+Wipe pad faces with clean, lint-free cloth & Daily (pre-use) & Use mild detergent only; no solvents \\
+Check hoses for visible damage, kinks, leaks & Daily (pre-use) & Escalate to maintenance if in doubt \\
+Verify alarm lights and acoustic alarm & Daily (pre-use) & Follow pre-use test routine \\
+Verify pendant key functions & Daily (pre-use) & Function test only (no load) \\
+Clean machine housings, covers, nameplates & Monthly & Keep safety labels and plates legible \\
+\bottomrule
+\end{longtable}
+
+% ============================
+\subsection{Planned Preventive Maintenance (\gls{ppm})}
+Scheduled inspections at fixed intervals.
+
+\begin{longtable}{p{0.45\linewidth} p{0.2\linewidth} p{0.35\linewidth}}
+\toprule
+\textbf{Task} & \textbf{Interval} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{Interval} & \textbf{Notes} \\
+\midrule
+\endhead
+Vacuum hold-time test & Monthly & Record decay time; investigate if < \SI{5}{min} \\
+Gauge calibration check (against reference) & Monthly & Trigger CBM if out of tolerance \\
+Tower anchorage bolt check & Monthly & \textbf{Check torque seal}; visual inspection \\
+Full hose and manifold inspection & Quarterly & Replace suspect hoses \\
+Pendant function test & Quarterly & Visual + continuity check \\
+Fastener torque inspection (pads, brackets, guards) & Quarterly & Re-torque to specification \\
+Alarm calibration and system test & Quarterly & Verify set-points and indication \\
+Electrical insulation / earth continuity test & Annually & \textbf{Requires LOTO}; record results \\
+Thorough inspection of vacuum circuits & Annually & Replace seals as needed \\
+Pad condition review; replace if worn & Annually & Use OEM wear gauge / limit \\
+Maintain maintenance logbook & Ongoing & Date, category, task, signature \\
+\bottomrule
+\end{longtable}
+
+\newpage
+% ============================
+\subsection{Corrective Maintenance (\gls{cm})}
+Actions following identified fault or component failure.
+
+\begin{longtable}{p{0.45\linewidth} p{0.2\linewidth} p{0.35\linewidth}}
+\toprule
+\textbf{Task} & \textbf{When} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{When} & \textbf{Notes} \\
+\midrule
+\endhead
+Replace damaged hose / fitting & As required & Leak test after replacement; update logbook \\
+Replace defective alarm or indicator & As required & Function test before return to service \\
+Replace damaged pendant / cable & As required & Electrical safety check; \textbf{Requires LOTO} if needed \\
+Rectify vacuum leaks (seals, joints) & As required & Re-test hold-time \\
+Investigate abnormal noise / vibration & As required & Root cause analysis; record actions \\
+\bottomrule
+\end{longtable}
+
+% ============================
+\subsection{Condition-Based Maintenance (\gls{cbm})}
+Triggered by monitoring results.
+
+\begin{longtable}{p{0.45\linewidth} p{0.2\linewidth} p{0.35\linewidth}}
+\toprule
+\textbf{Task} & \textbf{Trigger} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{Trigger} & \textbf{Notes} \\
+\midrule
+\endhead
+Replace pads at or below Airbus wear limit & Pad thickness below minimum & Use OEM wear gauge \\
+Investigate repeated alarm faults & Logged by control system & Download logs; fault analysis \\
+Investigate hold-time < \SI{5}{minutes} & During monthly test & Leak-hunt, seals/hoses; re-test \\
+Gauge calibration / adjustment & Out of tolerance & Triggered by monthly check \\
+\bottomrule
+\end{longtable}
+
+% ============================
+\subsection{Specialist Maintenance}
+\gls{oem}, Airbus, or statutory tasks.
+
+\begin{longtable}{p{0.45\linewidth} p{0.2\linewidth} p{0.35\linewidth}}
+\toprule
+\textbf{Task} & \textbf{Interval / Trigger} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Task} & \textbf{Interval / Trigger} & \textbf{Notes} \\
+\midrule
+\endhead
+LOLER Thorough Examination (Reg. 9) & Every 6 months & Statutory; certificate must be current \\
+Vacuum generator replacement & As required & Commissioning test; update records \\
+Structural weld repair or rectification & As required & \textbf{Do not perform on site}; may affect WLL \\
+WLL re-certification & After major repair / modification & Proof/load tests; update nameplate \\
+Control system software / safety upgrades & As required & OEM-controlled; document change \\
+\bottomrule
+\end{longtable}
+
+\begin{safetybox}
+Tasks flagged \emph{“Requires LOTO”} in the maintenance tables must follow the
+Safe Isolation procedure in Section~\ref{sec:loto}.
+\end{safetybox}
+
+% ============================
+% Section requirements:
+% Maintenance approach split by AM / PPM / CM / CBM / Specialist. — Airbus
+% Preventive maintenance list & intervals. — UKCA 1.7.4.2(r); EN 13155 7.1.3(a)
+% Safe methods / isolation (LOTO) & precautions. — UKCA 1.7.4.2(s); EN 13155 7.1.3(c)
+% Repair instructions & precautions. — EN 13155 7.1.3(b)
+% Use of original/equivalent spares. — EN 13155 7.1.3(d)
+% Maintenance records/logbook. — EN 13155 7.1.3(e)
+% LOLER in-service examination guidance. — LOLER Reg.9
+% ============================
+
+% ============================
+% Section requirements:
+% Maintenance approach split by AM / PPM / CM / CBM / Specialist. — Airbus
+% AM: operator tasks with photos/diagrams; frequency & duration. — Airbus
+% PPM: schedule with frequency & duration; safety-critical vs non-critical flagged. — Airbus
+% Task card fields for every task: steps; safety/ergonomics controls; environment; duration; tools (HW/SW); materials; spares; skills & competencies. — Airbus
+% Preventive maintenance list & intervals. — UKCA 1.7.4.2(r); EN 13155 7.1.3(a)
+% Safe methods / isolation (LOTO) & precautions. — UKCA 1.7.4.2(s); EN 13155 7.1.3(c)
+% Repair instructions & precautions. — EN 13155 7.1.3(b)
+% Use of original/equivalent spares. — EN 13155 7.1.3(d)
+% Maintenance records/logbook. — EN 13155 7.1.3(e)
+% LOLER in-service examination guidance:
+% State that users must arrange thorough examinations at required intervals/after exceptional circumstances; provide a template for records. — LOLER Reg.9 (employer duty; guidance only)
+% Include reference to WLL/SWL plate verification and accessory ID checks. — LOLER Reg.7 & Reg.9
+% ============================

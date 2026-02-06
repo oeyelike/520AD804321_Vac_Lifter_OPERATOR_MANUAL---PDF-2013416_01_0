@@ -1,0 +1,62 @@
+% --- Core packages ---
+\usepackage{graphicx}     % Insert images (\includegraphics)
+\usepackage{siunitx}      % Consistent SI units and number formatting
+\usepackage{float}        % Improved float placement control (H specifier)
+\usepackage{ragged2e}     % Provides \RaggedRight and better ragged text alignment
+\usepackage[most]{tcolorbox} % Styled callouts / safety boxes
+\usepackage{tikz}         % Vector graphics and diagrams
+\usetikzlibrary{arrows.meta, calc, decorations.pathreplacing} % TikZ libraries
+% ============================
+\usepackage{fancyhdr}     % Headers/footers so \pagestyle{fancy} works
+\usepackage{lastpage}     % Provides the LastPage label for total page count
+\usepackage{tocloft}      % ToC layout controls (number width, prefixes/suffixes)
+\usepackage{titlesec}     % Heading formatting (needed by \titleformat)
+% ============================
+% --- Tables ---
+\usepackage{longtable}    % Tables that can span multiple pages (e.g. fault tables)
+\usepackage{booktabs}     % Professional-looking horizontal rules (\toprule, \midrule, \bottomrule)
+\usepackage{array}        % Extended column definitions (p{..}, >{\raggedright}p{..}, etc.)
+%\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}} % centered vertically + horizontally
+\usepackage{tabularx}     % (if you already use this elsewhere) tables with auto-width columns
+\usepackage{makecell}     % Multi-line table cells with \makecell
+\usepackage{enumitem}     % Fine control of list spacing and inline lists
+\usepackage{pifont}   % Provides \ding{} symbols (e.g. bullets, checkmarks, crosses)
+% ============================
+
+% Default ToC formatting for sections (non-annex parts)
+\setlength{\cftsecnumwidth}{2.5em}   % normal width for "1", "2", ...
+\renewcommand{\cftsecpresnum}{}      % no prefix before number
+\renewcommand{\cftsecaftersnum}{\quad} % small gap after number
+% ============================
+% --- Hyperlinks (load before glossaries) ---
+\usepackage{hyperref}     % Clickable refs/URLs/TOC entries
+% ============================
+% --- Indexing ---
+% 'imakeidx' provides robust index handling (better than legacy 'makeidx'),
+% works well with 'hyperref', and supports advanced options/multiple indices.
+\usepackage{imakeidx}
+\makeindex[title=Index, intoc]
+% ============================
+% --- Glossaries and acronyms ---
+\usepackage[acronym]{glossaries} % Manage acronyms and glossary terms
+\makeglossaries                   % Enable glossary generation
+% ============================
+% --- Bibliography ---
+\usepackage[backend=biber,style=ieee,sorting=nyt]{biblatex} % IEEE style
+\addbibresource{references.bib}   % Reference database file
+% ============================
+% --- Page layout ---
+\usepackage[top=8mm,bottom=14mm,left=20mm,right=20mm,includehead,includefoot]{geometry} 
+% Custom margins; include header/footer space in layout
+% ============================
+\usepackage{amssymb}   % Provides \checkmark and other symbols
+% ============================
+% --- External PDF inclusion ---
+\usepackage{pdfpages}   % Allows embedding or appending external PDF files (e.g., supplier drawings, certificates)
+% --- Mathematical symbols (AMS) ---
+% Provides additional mathematical symbols such as \le, \ge, \Square, \checkmark, etc.
+% Required for checklist tables, inequalities, and general engineering notation.
+% --- Core AMS maths support ---
+\usepackage{amsmath}  % advanced math environments (align, gather, etc.)
+\usepackage{adjustbox}
+

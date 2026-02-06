@@ -1,0 +1,129 @@
+\newpage
+\section{Commissioning / Putting Into Service}\idxManual{Operator Manual!Commissioning}
+\label{sec:commissioning}
+
+This section describes the steps that must be completed before the 
+Vacuum Wing Lifter (VWL)\index{Vacuum Wing Lifter (VWL)} is released for operational service.  
+Commissioning ensures all protection systems operate correctly.  
+Only trained and competent personnel\idxRole{Competent Person}\idxRole{Operator} 
+under the supervision of a responsible person may perform these checks.
+
+% ---------------------------------------------------------------------------
+\subsection{Pre-Commissioning Checks}\idxManual{Operator Manual!Commissioning!Pre-commissioning checks}
+\label{subsec:precommissioning}
+Before energising or using the VWL, confirm that:
+\begin{itemize}
+  \item All structural fasteners, joints, and lifting attachments\idxComponent{Lifting attachment} 
+        are secure and undamaged.
+  \item All guards, covers, and protective panels\idxComponent{Guard}\idxComponent{Protective cover} 
+        are fitted.
+  \item Electrical and pneumatic connectors\idxComponent{Power connector}\idxComponent{Pneumatic connector} 
+        are correctly engaged and undamaged.
+  \item Vacuum pad faces\idxComponent{Vacuum pad} are clean and free of contamination.
+  \item Storage towers\idxComponent{Storage tower} are clear, stable, and correctly anchored.
+\end{itemize}
+
+\begin{dangerbox}
+\mbox{N}ever energise the system with covers removed or while personnel are within the danger zone.  
+Contact with live parts or moving assemblies will cause death or severe injury.
+\idxSafetyMessage{DANGER}
+\end{dangerbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Power-Up Procedure}\idxManual{Operator Manual!Commissioning!Power-up procedure}
+\label{subsec:firsttimepower}
+\begin{enumerate}
+  \item Connect the electrical supply (400 VAC, 16 A, 3-phase)\idxComponent{Electrical supply}.  
+  \item Switch on the main isolator\idxComponent{Main isolator}; verify indicator lamps\idxComponent{Indicator lamp} illuminate.  
+  \item Check that the pendant cable\idxControl{Pendant} is free from obstruction and that the emergency stop\idxControl{Emergency Stop} is released.  
+  \item Activate the pendant power-enable function to energise the control system\idxControl{Hold-to-run}.
+\end{enumerate}
+
+\begin{warningbox}
+\mbox{A}pply power only after verifying correct mechanical setup and secure suspension from the crane hook\idxComponent{Crane system}.  
+Incorrect sequencing may lead to unintentional actuation.
+\idxSafetyMessage{WARNING}
+\end{warningbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Functional Checks}\idxManual{Operator Manual!Commissioning!Functional checks}
+\label{subsec:functionaltests}
+Perform the following checks before the first operational lift:
+\begin{enumerate}
+  \item Start both vacuum generators\idxComponent{Vacuum pump}; confirm each circuit\idxComponent{Vacuum circuit} achieves safe holding pressure.
+  \item Confirm that vacuum decay performance meets requirements in Section~\ref{sec:operation}\idxManual{Operator Manual!Operation section}.
+  \item Verify both vacuum gauges\idxComponent{Vacuum gauge} and lights\idxComponent{Indicator lights} display normal values.
+  \item Test the acoustic and visual low-vacuum alarms\idxComponent{Alarm system}.
+  \item Press the emergency-stop\idxControl{Emergency Stop}; confirm immediate power isolation.
+  \item Release/reset the E-stop; confirm return to standby mode.
+\end{enumerate}
+
+\begin{warningbox}
+\mbox{D}o not conduct any functional tests while a load is suspended.  
+Vacuum or control fault simulation must only be performed with the VWL supported in storage towers\idxComponent{Storage tower}.
+\idxSafetyMessage{WARNING}
+\end{warningbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Operator Acceptance and Sign-Off}\idxManual{Operator Manual!Commissioning!Acceptance and sign-off}
+\label{subsec:acceptance}
+After successful completion of all functional checks, record the acceptance of the VWL for service:
+
+\begin{itemize}
+  \item Confirm all controls\idxControl{Control systems}, alarms\idxComponent{Alarm system}, 
+        and safety functions operate as described.
+  \item Verify that vacuum build time, decay performance, alarm thresholds, and emergency-stop response 
+        comply with EN~13155 Annex~B\idxStandard{BS EN 13155} and BS~EN~60204-1~§18\idxStandard{BS EN 60204-1}.
+  \item Verify all labels and markings\idxManual{Operator Manual!Markings and labels} are present and legible.
+  \item Ensure the Operator Manual\idxManual{Operator Manual} is available at the place of use.
+  \item Record operator and responsible person signatures in the Handover Form 
+        (Annex~\ref{app:commissioningform})\idxManual{Operator Manual!Annexes}.
+\end{itemize}
+
+\begin{safetybox}
+\mbox{T}he VWL must not be used until the commissioning checklist is fully completed and signed by authorised personnel\idxRole{Responsible Person}.  
+Unsigned or incomplete documentation invalidates release to service.
+\idxSafetyMessage{SAFETY INSTRUCTION}
+\end{safetybox}
+
+% ---------------------------------------------------------------------------
+\subsection{Operator Handover Record}\idxManual{Operator Manual!Commissioning!Handover record}
+\label{subsec:handoverrecord}
+The commissioning engineer\idxRole{Commissioning Engineer} shall formally hand over the VWL to the operating team.
+
+\begin{enumerate}
+  \item Record the names and signatures of operators receiving handover\idxRole{Operator}.  
+  \item Enter the commissioning engineer’s name, date, and VWL serial number\idxComponent{Serial number}.  
+  \item File the completed record in the project technical file\idxManual{Technical file} or document repository.  
+  \item Where required by Airbus controls, attach CISS/CIPS evidence\idxStandard{Airbus CISS/CIPS} 
+        and upload to the approved repository as part of the formal gate review.
+\end{enumerate}
+
+All commissioning records, handover logs, and operator training logs must be retained in accordance with 
+LOLER Reg.~9\idxStandard{LOLER} and site requirements.
+
+
+% ---------------------------------------------------------------------------
+% Section Compliance Notes:
+% - EN 13155 §7.1.1(l): Instructions for commissioning and testing of safety functions.
+% - EN 13155 Annex B: Vacuum build and decay performance; alarm activation behaviour.
+% - BS EN 60204-1 §19.7 and §18: Verification of protection measures and functional performance before use.
+% - UK SMSR 1.7.4.2(q) and 1.7.4.2(k): Instructions for installation, putting into service, and verification.
+% - LOLER Reg. 9: Maintenance of lifting equipment in a safe condition; record of examinations.
+% - Airbus project requirements: CISS/CIPS evidence and gate review documentation.
+% ---------------------------------------------------------------------------
+
+% ============================
+%  Section Requirements:
+% First-time power-up & functional tests (vacuum build/decay; alarm test; E-stop). — UKCA 1.7.4.2(k); EN 13155
+% Acceptance checklist & operator handover/training record. — UKCA 1.7.4.2(k)
+% Airbus gate link: capture evidence for CISS/CIPS packages. — Airbus
+% ============================
+% ============================
+%  Section Requirements:
+% Define operator-relevant pre-use checks before first production use (visual, vacuum build, alarms, controls). — LOLER Reg. 9(3); EN 13155 §7.2.3
+% Provide a checklist for “pre-production commissioning” under supervision of competent person. — UKCA 1.7.4.2(k); Airbus gate reviews
+% State criteria for acceptance / readiness for service (vacuum levels, alarm timings, labeling). — EN 13155 Annex B; EN 60204-1 §18
+% Link to formal FAT/SAT or customer acceptance procedures (CISS/CIPS evidence). — Airbus project requirements
+% Clarify documentation to be retained (signed checklists, training records). — LOLER Reg. 9; UK record-keeping
+% ============================

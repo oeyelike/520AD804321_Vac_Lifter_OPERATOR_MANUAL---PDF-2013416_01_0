@@ -1,0 +1,166 @@
+\newpage
+\section{Emergency Procedures}\idxManual{Operator Manual!Emergency procedures}
+\label{sec:emergencies}
+
+This section describes the required operator actions in the event of loss of power\idxComponent{Electrical system}, 
+vacuum alarms\idxComponent{Alarm system}, emergency-stop activation\idxControl{Emergency Stop}, or crane malfunction\idxComponent{Crane system}.  
+These procedures form part of the site’s emergency planning in accordance with LOLER Regulation~8\idxStandard{LOLER}.
+
+Operators\idxRole{Operator} must be familiar with all emergency actions before performing lifting operations.
+
+% ---------------------------------------------------------------------------
+\subsection{System Behaviour in an Emergency}\idxManual{Operator Manual!Emergency procedures!System behaviour}
+\label{subsec:systembehaviour}
+
+\paragraph{Emergency Stop (E-stop) Activation}\idxControl{Emergency Stop}
+Activating the E-stop immediately:
+\begin{itemize}
+  \item removes electrical power from all control functions (EN~60204-1 §10.7)\idxStandard{BS EN 60204-1};
+  \item freezes commanded movements of the VWL;
+  \item maintains vacuum hold using the reserve capacity of the A/B vacuum tanks\idxComponent{Vacuum tank};
+  \item leaves non-return valves closed to prevent backflow\idxComponent{Non-return valve}.
+\end{itemize}
+
+\textbf{Operator effect:}  
+The load remains held; no motions or adjustments can be made until the E-stop is reset and the system re-armed.
+
+\paragraph{Loss of Electrical Power}\idxComponent{Electrical supply}
+If site power fails:
+\begin{itemize}
+  \item vacuum generators\idxComponent{Vacuum pump} stop immediately;  
+  \item vacuum tanks provide hold-time per EN~13155 Annex~B\idxStandard{BS EN 13155};  
+  \item valves revert to fail-safe positions\idxComponent{Valve};  
+  \item alarms activate when power returns\idxComponent{Alarm system}.
+\end{itemize}
+
+\paragraph{Vacuum Alarm (Low Vacuum)}\idxComponent{Alarm system}
+If either circuit triggers a low-vacuum alarm:
+\begin{itemize}
+  \item audible and visual alarms activate;  
+  \item gauges/indicators show unsafe pressure\idxComponent{Vacuum gauge};  
+  \item redundant circuits\idxComponent{Vacuum circuit} maintain temporary load hold.
+\end{itemize}
+
+\textbf{Operator effect:}  
+Requires immediate controlled lowering to a safe support.
+
+\paragraph{Crane Control Fault}\idxComponent{Crane system}
+If the crane becomes unresponsive:
+\begin{itemize}
+  \item keep the load stationary and prevent personnel access;  
+  \item maintain vacuum hold until crane recovery begins;  
+  \item do not attempt manual release or manipulation of the VWL.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\subsection{Operator Actions During an Emergency}\idxManual{Operator Manual!Emergency procedures!Operator actions}
+\label{subsec:operatoractions}
+
+\paragraph{1. Low-Vacuum Alarm}\idxComponent{Alarm system}
+\begin{enumerate}
+  \item Stop all motion immediately.  
+  \item Announce “STOPPING – VACUUM ALARM”.  
+  \item Maintain the load steady.  
+  \item Lower the load to a prepared support surface.  
+  \item Once supported, isolate power to the VWL\idxComponent{Electrical supply}.  
+  \item Report the fault to maintenance\idxRole{Maintenance Technician}.
+\end{enumerate}
+
+\paragraph{2. Loss of Power}\idxComponent{Electrical system}
+\begin{enumerate}
+  \item Maintain control of the pendant\idxControl{Pendant}.  
+  \item Wait for power restoration and confirm restart.  
+  \item Check vacuum levels on both circuits\idxComponent{Vacuum circuit}.  
+  \item Lower the load if either circuit is outside safe range.  
+  \item Report the incident per site procedures.
+\end{enumerate}
+
+\paragraph{3. Emergency Stop Activation}\idxControl{Emergency Stop}
+\begin{enumerate}
+  \item Ensure no personnel are beneath the suspended load\idxSafetyMessage{DANGER}.  
+  \item Identify the source of the emergency.  
+  \item Reset the E-stop when safe; confirm normal indicator status\idxComponent{Indicator lights}.  
+  \item Re-test vacuum build and alarms before resuming operations\idxComponent{Alarm system}.
+\end{enumerate}
+
+\paragraph{4. Crane Fault}\idxComponent{Crane system}
+\begin{enumerate}
+  \item Keep personnel clear\idxSafetyMessage{WARNING}.  
+  \item Notify crane operator or site lifting coordinator\idxRole{Lifting Coordinator}.  
+  \item Follow the crane manufacturer’s emergency recovery procedure.  
+  \item Do not release vacuum until the crane is stabilised.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\subsection{Controlled Recovery Procedures}\idxManual{Operator Manual!Emergency procedures!Controlled recovery}
+\label{subsec:controlledrecovery}
+
+If emergency conditions require removing the wing from the VWL:
+
+\begin{enumerate}
+  \item Lower the wing onto a verified mechanical support\idxComponent{Support cradle}.  
+  \item Verify both vacuum circuits are at zero pressure (valves open to atmosphere).  
+  \item Inspect pad-contact areas\idxComponent{Vacuum pad} for full support.  
+  \item Initiate vacuum release using the hold-to-run control\idxControl{Hold-to-run}.  
+  \item Confirm full detachment before moving the crane or VWL.
+\end{enumerate}
+
+No release command may be issued while the wing is held only by vacuum.
+
+% ---------------------------------------------------------------------------
+\subsection{Emergency Contacts and Escalation}\idxManual{Operator Manual!Emergency procedures!Escalation}
+\label{subsec:escalation}
+
+Escalate immediately if:
+\begin{itemize}
+  \item the load cannot be lowered safely,  
+  \item vacuum cannot be restored,  
+  \item the crane is unresponsive,  
+  \item personnel safety is at risk\idxSafetyMessage{DANGER}.
+\end{itemize}
+
+Notify:
+\begin{itemize}
+  \item \textbf{Airbus Lifting Coordinator / Area Supervisor}\idxRole{Lifting Coordinator};  
+  \item \textbf{Site Emergency Response};  
+  \item \textbf{Airbus EHS Representative}\idxRole{EHS Representative}.  
+\end{itemize}
+
+External emergency services must be contacted where required.
+
+% ---------------------------------------------------------------------------
+\subsection{Training and Drills}\idxManual{Operator Manual!Emergency procedures!Training and drills}
+\label{subsec:trainingdrills}
+
+Operators shall participate in periodic emergency-response drills mandated by Airbus EHS\idxRole{Operator}\idxRole{EHS Representative}.  
+Training includes:
+\begin{itemize}
+  \item correct use of emergency-stop system\idxControl{Emergency Stop};  
+  \item recognition of vacuum alarms\idxComponent{Alarm system};  
+  \item controlled-lowering procedures;  
+  \item communication protocols during incidents.
+\end{itemize}
+
+Records of training shall be retained per site procedures.
+
+%and IEC/IEEE~82079-1 guidance.
+
+% ---------------------------------------------------------------------------
+% Section Requirements:
+% - Actions for loss of power, vacuum alarms, E-stop, crane fault — EN 13155 Annex B; EN 60204-1 §10.7
+% - Behaviour under E-stop and power failure (brakes, vacuum tanks, valves) — UKCA 1.2.4; 1.2.5
+% - Controlled recovery (lowering, securing, transferring to supports) — LOLER Reg. 8
+% - Escalation route to site emergency response — Airbus EHS
+% - Training and periodic drills — IEC/IEEE 82079-1
+% ============================
+
+
+
+% ============================
+%  Section Requirements:
+% Define actions for loss of power, vacuum alarms, emergency stop, or crane fault. — EN 13155 Annex B; EN 60204-1 §10.7
+% Explain behaviour of the system under E-stop and power failure (brakes, vacuum tanks, valves). — UKCA 1.2.4; 1.2.5
+% Provide controlled recovery procedures (lowering load, securing wing, transferring to mechanical supports). — LOLER Reg. 8 (planning for emergencies)
+% Include contact/escalation route for site emergency response. — Airbus site EHS
+% Refer to periodic drills or training expectations if mandated. — IEC/IEEE 82079-1 training info
+% ============================

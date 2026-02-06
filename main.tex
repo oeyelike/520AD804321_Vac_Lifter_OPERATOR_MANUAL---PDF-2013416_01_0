@@ -1,0 +1,125 @@
+\documentclass[a4paper,11pt]{article}
+% ===============================================================================================
+% VACUUM LIFTER MANUAL — MASTER LATEX SOURCE (main.tex)
+% ===============================================================================================
+% Author: Martyn Smith
+% Organisation: Electroimpact UK Ltd
+%
+% This file forms the root of the Vacuum Lifter Operator Manual.
+% Contributors should read:
+%
+%       >>>  read_me.tex  <<<
+%
+% The read_me.tex file defines:
+%   • Mandatory content requirements for each chapter
+%   • Compliance obligations (UKCA/SMSR, BS EN 13155, BS EN 60204-1, LOLER, ISO 12100)
+%   • Airbus documentation expectations
+%   • The prescribed IEC/IEEE 82079-1 document structure
+%   • Naming conventions, cross-referencing rules, and diagram standards
+%
+% Authors should:
+%   • Follow the section order stated in read_me.tex
+%   • Replace placeholders with configuration-specific content only
+%   • Use clear images, diagrams, and approved torque/limit data.
+%   • Ensuring traceability to EHSR clauses and engineering evidence keeps content relevant.
+%
+% This header ensures long-term consistency, auditability,
+% and conformance of the delivered manual set.
+% ===============================================================================================
+
+% --- Modular preamble ---
+\input{preamble/fonts}        % setspace lives here (needed by \tighttoc)
+\input{preamble/colors}       % defines brand/safety colours
+\input{preamble/packages}     % loads graphicx, tcolorbox, fancyhdr, geometry, hyperref...
+\input{preamble/tables}       % tabularx, booktabs, longtable, caption
+\input{preamble/annexes}      % \startannexes (needs titlesec already loaded)
+\input{preamble/layout}       % metadata + \headerlogo (graphicx already loaded)
+\input{preamble/macros}       % \makefrontcover, \tighttoc (uses geometry/colours/tables)
+\input{preamble/glossary_entries}
+% ============================
+\begin{document}
+% Cover Page
+\makefrontcover
+\pagestyle{fancy}
+\setcounter{page}{1}
+% ============================
+\tighttoc % Table of Contents
+% ============================
+% 1. Revision History
+\input{content/revision_history}
+% ============================
+\input{content/declaration}
+% ============================
+% . Acronyms and glossary
+% \glsaddall % keep commented to show only used terms
+\printglossary[type=\acronymtype,title=Acronyms Used]
+\printglossary[type=standards,title=Standards Referenced] % (optional)
+\printglossary[title=Glossary]
+\newpage
+% ============================
+\input{content/purpose_and_use}
+% ============================
+\input{content/safety_information}
+% ============================
+\input{content/product_description}
+% ============================
+\input{content/content_components} % Components & Identification
+% ============================
+\input{content/technical_data}
+% ============================
+\input{content/transport_handling_storage}
+% ============================
+%\input{content/installation_and_integration}
+% ============================
+\input{content/commissioning}
+% ============================
+\input{content/operation}
+% ============================
+\input{content/emergency_procedures}
+% ============================
+%\input{content/maintenance}
+% ============================
+\input{content/troubleshooting}
+% ============================
+\input{content/inspection_LOLER_records}
+% ============================
+%\input{content/decommissioning}
+\clearpage
+% ============================
+
+% ============================
+% Annexes
+\startannexes
+% ============================
+\input{annexes/annex_circuit_diagrams}
+% ============================
+\input{annexes/annex_technical_data}
+% ============================
+\input{annexes/annex_label_catalogue}
+% ============================
+%\input{annexes/annex_drawings_pack}
+% ============================
+%\input{annexes/annex_FMEA}
+% ============================
+\input{annexes/annex_training_materials}
+% ============================
+%\input{annexes/annex_BOM}
+% ============================
+%\input{annexes/annex_spare_parts}
+% ============================
+\input{annexes/annex_inspection_forms}
+% ============================
+%\input{annexes/annex_commissioning_form}
+% ============================
+\input{annexes/annex_illustration_checklist}
+% ============================
+% ============================================================
+% PRINT INDEX
+% ============================================================
+\clearpage
+\printindex
+
+\newpage
+% --- Bibliography ---
+\printbibliography
+\end{document}

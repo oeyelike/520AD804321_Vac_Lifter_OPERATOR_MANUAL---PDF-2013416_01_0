@@ -1,0 +1,469 @@
+% =================================================================================================
+% README — VACUUM LIFTER OPERATOR / MAINTENANCE MANUAL CONTENT REQUIREMENTS
+% (Do not remove — this file defines the mandatory structure for all VWL manuals)
+%
+% This manual must comply with:
+%   • IEC/IEEE 82079-1 (structure of instructions)
+%   • UKCA Supply of Machinery (Safety) Regulations 2008 (SMSR)
+%   • BS EN 13155 (non-fixed load lifting attachments)
+%   • BS EN 60204-1 (electrical equipment of machinery – documentation requirements)
+%   • ISO 12100 (safety of machinery – risk assessment principles)
+%   • LOLER (lifting operations & lifting equipment regulations)
+%   • Airbus requirements for documentation, training, and CIPS/CISS acceptance gates
+%   • Customer-specific project requirements
+%
+% Populate each section of the manual by replacing placeholders with machine-specific data,
+% pictures, torque values, diagrams, pad layouts, electrical information, and project IDs.
+% =================================================================================================
+%
+% -------------------------------------------------------------------------------------------------
+% 1) COVER & IDENTIFICATION
+% -------------------------------------------------------------------------------------------------
+% Required elements:
+%   • Document title & product name (designation, model, type)
+%   • Manufacturer name & address (and authorised representative if applicable)
+%   • Language statement “Original Instructions in English”
+%   • Revision, document code, serial number, series/type
+%   • Location of UKCA/marking and reference to label annex
+%   • Airbus project identifier and approval placeholder
+%   • Index/list of electrical-package documents (60204-1 §17.2)
+%   • Define document cross-referencing method per IEC 62023 (60204-1 §17.3)
+%
+% Populate with:
+%   → Pull data from product designation macros, cover image files, and label catalogue.
+%
+% -------------------------------------------------------------------------------------------------
+% 2) DECLARATION OF CONFORMITY (UKCA)
+% -------------------------------------------------------------------------------------------------
+% Include:
+%   • Full UK Declaration of Conformity text (or attach as annex)
+%   • Standards applied (EN 13155, EN 60204-1, etc.)
+%   • Responsible person signature/date
+%
+% Populate with:
+%   → Replace placeholders with project-specific standards list and responsible person.
+%
+% -------------------------------------------------------------------------------------------------
+% 3) TABLE OF CONTENTS
+% -------------------------------------------------------------------------------------------------
+% Auto-generated; ensure section numbers match IEC/IEEE 82079-1 sequence.
+%
+% -------------------------------------------------------------------------------------------------
+% 4) ABOUT THIS MANUAL (HOW TO USE)
+% -------------------------------------------------------------------------------------------------
+% Must include:
+%   • How to use the manual; ISO 7010/ISO 3864 symbols; typography conventions
+%   • Target audience: operators, maintainers, supervisors
+%   • Scope: specific vacuum lifter configuration delivered
+%   • Link to Airbus Training Manuals hierarchy
+%   • Documentation standards used (IEC 61082, 61346/81346 designations, 62027 parts lists)
+%
+% Populate with:
+%   → Insert pictogram legend; define naming conventions; declare configuration ID.
+%
+% -------------------------------------------------------------------------------------------------
+% 5) SAFETY INFORMATION
+% -------------------------------------------------------------------------------------------------
+% Minimum required:
+%   • General safety rules & prohibitions (warnings before steps; consequence stated)
+%   • Residual risks
+%   • PPE table + pictograms
+%   • Overview of safety devices (E-stop, alarms, vacuum monitoring)
+%   • Restrictions: hazardous atmospheres, persons under load, lifting of persons
+%   • Emergency actions: E-stop, response to alarms, loss of vacuum
+%   • Electrical safeguarding explanations (60204-1 §17.2(b)7–12)
+%   • LOTO preparation; maintenance isolation principles
+%
+% Populate with:
+%   → Add equipment photos showing alarms, valves, guards, emergency stop devices.
+%
+% -------------------------------------------------------------------------------------------------
+% 6) PRODUCT DESCRIPTION
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • System description (beam + vacuum circuits A and B + power + controls)
+%   • Intended use and limits of use
+%   • Foreseeable misuse
+%   • Technical data: WLL, pad layouts, configurations, rotation/tilt limits
+%   • Operating envelope, COG envelopes
+%   • Temperature/environmental limits
+%   • Marking & label overview
+%   • Electrical characteristics (voltage, current, earthing, fault level, etc.)
+%   • Residual electrical risks
+%
+% Populate with:
+%   → Insert system CAD images; configuration-specific WLL table; pad spacing diagrams.
+%
+% -------------------------------------------------------------------------------------------------
+% 7) TRANSPORT, HANDLING & STORAGE
+% -------------------------------------------------------------------------------------------------
+% Must include:
+%   • Handling and securing requirements
+%   • Weights of components + lifting diagrams
+%   • Electrical package storage requirements (60204-1 §17.2(b)10)
+%
+% Populate with:
+%   → Add storage trolley diagrams, mass tables, centre-of-gravity positions.
+%
+% -------------------------------------------------------------------------------------------------
+% 8) INSTALLATION & INTEGRATION ON CRANE
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • Assembly, mounting, interface, torque values
+%   • Fitting/coupling/adjustment on crane
+%   • Post-installation checks
+%   • Cable requirements & protective device selection (60204-1 §17.4)
+%   • Clearance requirements for service/maintenance
+%
+% Populate with:
+%   → Insert torque tables, bolt diagrams, lifting interface images, calibration steps.
+%
+% -------------------------------------------------------------------------------------------------
+% 9) COMMISSIONING / PUTTING INTO SERVICE
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • First power-up process
+%   • Functional tests (vacuum build, decay, alarm test, E-stop test)
+%   • Acceptance checklist & operator handover
+%   • Airbus commissioning evidence (CISS/CIPS)
+%
+% Populate with:
+%   → Add commissioning test sheets, vacuum decay plots, alarm screenshots.
+%
+% -------------------------------------------------------------------------------------------------
+% 10) OPERATION
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • Pre-use checks
+%   • Normal operating sequence (approach → set → lift → move → place → release)
+%   • Load restrictions: hot/porous/oily surfaces
+%   • Special atmospheres, wind restrictions
+%   • Quick instructions / label reproductions
+%   • Operation block diagrams and function diagrams (60204-1 §17.5)
+%   • Programming instructions (if used)
+%
+% Populate with:
+%   → Add images of pendant controls and vacuum gauges; include step-by-step sequences.
+%
+% -------------------------------------------------------------------------------------------------
+% 11) MAINTENANCE (AIRBUS FORMAT)
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • Split into AM / PPM / CM / CBM / Specialist
+%   • Task cards including steps, risks, PPE, tools, duration, materials
+%   • Preventive maintenance list & intervals
+%   • LOTO + safe isolation
+%   • Repair instructions; spare parts; use of OEM components
+%   • LOLER in-service examination guidance
+%   • Software/protective device test methods (60204-1 §17.8–17.9)
+%
+% Populate with:
+%   → Insert maintenance task cards, exploded diagrams, spare parts lists and photos.
+%
+% -------------------------------------------------------------------------------------------------
+% 12) TROUBLESHOOTING
+% -------------------------------------------------------------------------------------------------
+% Must include:
+%   • Symptom → cause → action tables
+%   • Emergency behaviours including vacuum alarms, recovery actions
+%
+% Populate with:
+%   → Add error messages from HMI; vacuum loss examples; alarm screenshots.
+%
+% -------------------------------------------------------------------------------------------------
+% 13) TECHNICAL REFERENCE & DATA
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • Noise/emissions
+%   • Accessories/tooling characteristics
+%   • Electrical circuit diagrams (IEC 60617 symbols; terminal diagrams)
+%   • Interconnection diagrams for external devices
+%   • Electrical supply characteristics, currents, voltage drop limits
+%
+% Populate with:
+%   → Insert final electrical schematics; vacuum P&ID; pneumatic diagrams; connector tables.
+%
+% -------------------------------------------------------------------------------------------------
+% 14) DECOMMISSIONING & DISPOSAL
+% -------------------------------------------------------------------------------------------------
+% Required:
+%   • Safe process for decommissioning, dismantling, residual energy control, disposal
+%
+% Populate with:
+%   → Add end-of-life procedure, isolation sequence, environmental disposal rules.
+%
+% -------------------------------------------------------------------------------------------------
+% 15) ANNEXES
+% -------------------------------------------------------------------------------------------------
+% Include:
+%   • Label catalogue & WLL plates
+%   • Electrical/pneumatic/vacuum diagrams
+%   • Airbus drawings pack (GA, P&ID, logic diagrams)
+%   • FMEA and training material
+%   • BoM and recommended spares
+%   • Inspection & maintenance forms (LOLER templates)
+%   • Vacuum system test conditions
+%
+% Populate with:
+%   → Insert all configuration-specific drawings and evidence required for CIPS1/CIPS2.
+%
+% -------------------------------------------------------------------------------------------------
+% AIRBUS REQUIREMENTS – FILE NAMING
+% -------------------------------------------------------------------------------------------------
+% Format:
+%     SAP Equipment ID + Document Name + Version Vx.x + Date (YYYY-MM-DD)
+% Example:
+%     100234231 Operator Manual V1.2 (2021-02-02).pdf
+%
+% Ensure all PDF outputs follow this naming rule before submission.
+%
+% =================================================================================================
+% HOW TO POPULATE THIS MANUAL (AUTHOR WORKFLOW)
+% =================================================================================================
+% 1. Start from the template and replace all “\todo{}” placeholders with project-specific data.
+% 2. Insert mechanical and electrical diagrams exported from CATIA/ECAD into /images/.
+% 3. Update WLL tables and configuration limits from the engineering calculations.
+% 4. Insert vacuum performance data (build/decay curves) from commissioning logs.
+% 5. Populate maintenance task cards from the Maintenance Team workbook.
+% 6. Insert risk assessment references (EHSR table, DFMEA references).
+% 7. Update label catalogue with final ISO 7010 artwork and label coordinates.
+% 8. Validate that all clauses required by EN 13155, EN 60204-1 and SMSR are present.
+% 9. Export PDF, apply Airbus file naming, upload to SharePoint for review.
+%
+% =================================================================================================
+%
+% =====================================================================
+% ISO 12100:2010 — 6.4.5 REQUIREMENTS FOR INSTRUCTION HANDBOOK
+% Applicability: Vacuum Lifter User Manual (UM) + Maintenance Manual (MM)
+% This checklist is for authors to verify that all ISO 12100 6.4.5
+% requirements are covered across the documentation set.
+% =====================================================================
+%
+% =============================
+% 6.4.5.1 CONTENTS
+% =============================
+%
+% a) TRANSPORT, HANDLING AND STORAGE
+% ----------------------------------
+% UM / MM:
+% [ ] Define storage conditions for the vacuum lifter 
+%     (temperature range, humidity, protection from contamination, UV, etc.).
+% [ ] State overall dimensions and mass(es) of the assembled lifter.
+% [ ] Identify position(s) of centre(s) of gravity for lifting / handling.
+% [ ] Provide handling instructions, including:
+%       - Drawings showing approved lifting / slinging points.
+%       - Any restrictions on lifting orientation or configuration.
+%       - Warnings against lifting by non-designated features.
+%
+% b) INSTALLATION AND COMMISSIONING
+% ---------------------------------
+% UM (with cross-ref to installation section):
+% [ ] Describe fixing / anchoring method (e.g. storage posts, floor fixings).
+% [ ] State requirements to limit transmitted noise and vibration where relevant.
+% [ ] Define assembly and mounting conditions (interfaces with crane hook, posts, AGV etc.).
+% [ ] Specify minimum space / envelope required:
+%       - For normal operation (operator standing area, swing radius, under-wing access).
+%       - For maintenance access (panels, valves, controls, pads).
+% [ ] Define permissible environmental conditions:
+%       - Temperature range (including 80 °C exposure cycles if applicable).
+%       - Humidity, dust, chemical exposure, outdoor/indoor use, etc.
+%       - Any electromagnetic constraints (e.g. near VFDs, radio systems).
+% [ ] Provide instructions for power connection (if relevant):
+%       - Supply type, voltage, frequency.
+%       - Protection against overload and short circuit (reference to EN 60204-1).
+% [ ] Provide guidance on waste removal / disposal during installation/commissioning 
+%     (packaging, protective covers, transit fixtures).
+% [ ] Where required, specify additional protective measures to be implemented 
+%     by the user (e.g. perimeter guarding, safety distances, local safety signs).
+%
+% c) INFORMATION ABOUT THE MACHINE ITSELF
+% ---------------------------------------
+% UM:
+% [ ] Provide a detailed description of the vacuum lifter:
+%       - Structure, main beam, pads, frame, storage towers.
+%       - Guards, protective covers, and safety devices (vacuum reservoirs, NRVs, alarms).
+% [ ] Define the complete range of intended applications:
+%       - Types of wing or component the lifter is designed for.
+%       - Surface conditions required (cleanliness, flatness, coatings).
+%       - Prohibited uses (e.g. lifting personnel, lifting unknown loads, lifting wet/oily surfaces).
+% [ ] Include diagrams / schematics:
+%       - General arrangement.
+%       - Functional schematic of vacuum circuits A and B.
+%       - Safety-related functions (e.g. alarm logic, E-stop behaviour).
+% [ ] Provide data on emissions where relevant:
+%       - Noise levels (measurement method, conditions, uncertainties).
+%       - Vibration, radiation, or hazardous emissions if applicable.
+% [ ] Reference or annex technical documentation of electrical equipment 
+%     (EN 60204-1 compliant documentation set).
+% [ ] Reference documents / declarations showing compliance 
+%     with mandatory requirements (SMSR, UKCA, LOLER, EN 13155).
+%
+% d) INFORMATION RELATING TO USE
+% ------------------------------
+% UM:
+% [ ] Clearly state the intended use of the vacuum lifter.
+% [ ] Provide description and identification of manual controls / actuators:
+%       - Pendant buttons, selector switches, indicators.
+%       - Link to layout diagrams showing locations.
+% [ ] Explain setting and adjustment procedures:
+%       - Vacuum setpoints, alarm thresholds (if user-adjustable).
+%       - Configurable parameters / modes (e.g. maintenance vs normal mode).
+% [ ] Describe all stopping modes:
+%       - Normal stop.
+%       - Emergency stop behaviour (what stops, what is held, what remains energised).
+%       - Behaviour on loss and restoration of power.
+% [ ] Clearly identify residual risks:
+%       - Hazards that could not be fully eliminated (e.g. suspended load, crushing zones).
+%       - Required operator behaviour / exclusions to control residual risk.
+% [ ] Describe particular risks from specific applications or accessories:
+%       - Use with different wing variants, unusual load geometries, partial pad engagement.
+%       - Additional safeguards required in these cases.
+% [ ] Identify reasonably foreseeable misuse and prohibited applications:
+%       - Lifting dirty or heavily curved surfaces outside the specification.
+%       - Using the lifter as an anchorage point, towing, or side-pulling.
+% [ ] Provide guidance on fault identification and location:
+%       - Typical faults, symptoms, diagnostic indicators.
+%       - Basic fault-finding steps before calling maintenance.
+% [ ] Define personal protective equipment (PPE) requirements:
+%       - Minimum PPE (e.g. bump caps, safety shoes, eye protection).
+%       - Any additional PPE for specific tasks (e.g. cleaning with chemicals).
+%       - Training requirements for operators and supervisors.
+%
+% e) INFORMATION FOR MAINTENANCE
+% ------------------------------
+% MM:
+% [ ] Define the nature and frequency of inspections for safety functions:
+%       - Vacuum circuit integrity.
+%       - Alarm and interlock testing (e.g. vacuum decay test, warning devices).
+%       - Structural inspections (pads, beam, welds, anchors).
+% [ ] Specify safety-critical spare parts:
+%       - Pads, seals, hoses, valves, sensors, safety components.
+%       - Requirements for genuine or equivalent parts.
+% [ ] Identify maintenance operations requiring skilled personnel:
+%       - Work on electrical systems, vacuum circuits, structural repairs.
+%       - Software/parameter changes affecting safety performance.
+% [ ] Identify maintenance actions that may be carried out by trained users:
+%       - Routine cleaning, simple pad changes, basic visual checks.
+% [ ] Provide drawings and diagrams to support maintenance:
+%       - Circuit diagrams, exploded views, parts lists.
+%       - Clear references to locations and component IDs.
+%
+% f) DISMANTLING, DISABLING AND SCRAPPING
+% ---------------------------------------
+% UM / MM:
+% [ ] Provide instructions for safely disabling and dismantling the lifter:
+%       - Isolation of energy sources (vacuum, electrical, hydraulic/pneumatic if present).
+%       - Depressurisation and removal of residual energy.
+% [ ] Provide guidance for scrapping / disposal:
+%       - Handling of oils, seals, electrical components.
+%       - Disposal routes for steel structures, elastomers, electronics.
+%
+% g) INFORMATION FOR EMERGENCY SITUATIONS
+% ---------------------------------------
+% UM (with cross-refs to emergency procedures):
+% [ ] Define operating method in case of accident or breakdown:
+%       - Loss of vacuum / alarm conditions.
+%       - Crane fault while load is suspended.
+%       - Steps to secure the load and area.
+% [ ] Specify suitable fire-fighting means near the equipment (if relevant).
+% [ ] Warn about potential emission or leakage of hazardous substances:
+%       - E.g. hydraulic oil, compressed air, process fumes if relevant.
+%       - Provide guidance on basic containment / response.
+%
+% h) SEPARATION OF MAINTENANCE INSTRUCTIONS
+% -----------------------------------------
+% UM / MM:
+% [ ] Ensure instructions intended for skilled maintenance personnel
+%     are clearly separated from those intended for operators / non-specialists.
+% [ ] Use explicit headings or icons to distinguish:
+%       - “For maintenance staff only”.
+%       - “Tasks permitted for operators”.
+%
+%
+% =============================
+% 6.4.5.2 PRODUCTION OF THE HANDBOOK
+% =============================
+%
+% a) LEGIBILITY AND EMPHASIS
+% --------------------------
+% [ ] Use a typeface and size that ensures good legibility (consider 10–12 pt body text).
+% [ ] Emphasise safety warnings using:
+%       - Consistent signal words (DANGER / WARNING / CAUTION).
+%       - Pictograms, boxes, or colour where permitted by company style.
+%
+% b) LANGUAGE
+% -----------
+% [ ] Provide the “original” language version (e.g. English) and translations as required.
+% [ ] Clearly distinguish each language and keep text close to relevant illustrations.
+%
+% c) ILLUSTRATIONS
+% ----------------
+% [ ] Support text with diagrams wherever they improve understanding:
+%       - Show locations of actuators, indicators, labels, lifting points.
+% [ ] Ensure images are placed adjacent to the text they explain and follow the
+%     order of operations described.
+%
+% d) TABLES
+% ---------
+% [ ] Use tables where they aid clarity:
+%       - Technical data, PPE requirements, maintenance intervals, fault tables.
+% [ ] Keep tables close to the related text (same section/page where possible).
+%
+% e) USE OF COLOUR
+% ----------------
+% [ ] Consider colour for components requiring rapid identification:
+%       - Emergency stop devices, status indicators, key labels, zone markings.
+%
+% f) TABLE OF CONTENTS / INDEX
+% ----------------------------
+% [ ] Include a table of contents and/or an index if the manual is substantial.
+%
+% g) SAFETY INSTRUCTIONS FOR IMMEDIATE ACTION
+% -------------------------------------------
+% [ ] Ensure safety instructions that involve immediate action 
+%     (e.g. emergency procedures) are presented in a form that is 
+%     quickly accessible to the operator (quick-reference pages, summary boxes).
+%
+%
+% =============================
+% 6.4.5.3 DRAFTING & EDITING
+% =============================
+%
+% a) RELATIONSHIP TO MODEL
+% ------------------------
+% [ ] Clearly link the manual to the specific vacuum lifter model:
+%       - Product designation, serial number range, configuration.
+% [ ] Clarify where instructions apply only to certain variants.
+%
+% b) COMMUNICATION PRINCIPLES ("SEE – THINK – USE")
+% -------------------------------------------------
+% [ ] Ensure information follows logical sequences of operation.
+% [ ] Anticipate operator questions (“How?” / “Why?”) and answer them explicitly.
+%
+% c) CLARITY AND CONSISTENCY
+% --------------------------
+% [ ] Keep instructions as simple and concise as possible without losing accuracy.
+% [ ] Use consistent terminology, symbols, and units throughout.
+% [ ] Explain any unusual technical terms in a glossary or footnote.
+%
+% d) NON-PROFESSIONAL USERS (IF APPLICABLE)
+% -----------------------------------------
+% [ ] If non-professional users are foreseen, adapt wording and structure 
+%     so they can understand and safely use the equipment.
+% [ ] If PPE is required, ensure key PPE information is obvious at the 
+%     point of selection / purchase (where relevant) and on the machine itself.
+%
+% e) DURABILITY AND AVAILABILITY
+% ------------------------------
+% [ ] Provide the instructions in a durable format (robust printed manual or 
+%     durable PDF distribution).
+% [ ] Encourage users to keep the manual for future reference.
+% [ ] If information is supplied electronically:
+%       - Ensure safety-critical instructions that require immediate action
+%         are also available in hard copy at the point of use.
+%
+% =====================================================================
+% END OF ISO 12100 §6.4.5 CHECKLIST FOR VACUUM LIFTER MANUALS
+% =====================================================================
+% END OF README
+% =================================================================================================

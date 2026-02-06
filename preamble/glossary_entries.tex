@@ -1,0 +1,123 @@
+% --- Acronyms ---
+\newacronym{am}{AM}{Autonomous Maintenance}
+\newacronym{bom}{BOM}{Bill of Materials}
+\newacronym{cat}{Cat.}{Category (ISO 13849)}
+\newacronym{ccf}{CCF}{Common Cause Failure}
+\newacronym{cog}{CoG}{Centre of Gravity}
+\newacronym{cp}{CP}{Competent Person}
+\newacronym{cm}{CM}{Corrective Maintenance}
+\newacronym{cbm}{CBM}{Condition-Based Maintenance}
+\newacronym{cpr}{CPR}{Construction Products Regulation}
+\newacronym{dcavg}{DC\_avg}{Diagnostic Coverage (average)}
+\newacronym{dfmea}{DFMEA}{Design Failure Modes and Effects Analysis}
+\newacronym{ec2}{EC2}{Eurocode 2: Design of concrete structures}
+\newacronym{ec3}{EC3}{Eurocode 3: Design of steel structures}
+\newacronym{ehsr}{EHSR}{Essential Health and Safety Requirement}
+\newacronym{emc}{EMC}{Electromagnetic Compatibility}
+\newacronym{estop}{E-stop}{Emergency Stop}
+% ============================
+%\newacronym{en13155}{BS EN 13155}{Non-fixed load lifting attachments}
+%\newacronym{en60204}{BS EN 60204-1}{Electrical equipment of machines}
+% ============================
+\newacronym{eta}{ETA}{European Technical Assessment}
+\newacronym{fat}{FAT}{Factory Acceptance Test}
+\newacronym{ga}{GA}{General Assembly drawing}
+\newacronym{htr}{HTR}{Hold-to-Run}
+\newacronym{ip}{IP}{Ingress Protection rating}
+\newacronym{itp}{ITP}{Inspection and Test Plan}
+\newacronym{ltb}{LTB}{Lateral–Torsional Buckling}
+\newacronym{loto}{LOTO}{LockOut-TagOut}
+\newacronym{mttfd}{MTTF\_d}{Mean Time to dangerous Failure}
+\newacronym{ndt}{NDT}{Non-Destructive Testing}
+\newacronym{oem}{OEM}{Original Equipment Manufacturer}
+\newacronym{ppe}{PPE}{Personal Protective Equipment}
+\newacronym{ppm}{PPM}{Planned Preventative Maintenance}
+\newacronym{pfhd}{PFH\_d}{Probability of dangerous failure per hour}
+\newacronym{pfmea}{PFMEA}{Process Failure Modes and Effects Analysis}
+\newacronym{plr}{PLr}{Required Performance Level}
+\newacronym{rams}{RAMS}{Risk Assessment and Method Statement}
+\newacronym{rhs}{RHS}{Rectangular Hollow Section}
+\newacronym{rpf}{RPF}{Required Pump Flow}
+\newacronym{rpn}{RPN}{Risk Priority Number}
+\newacronym{sat}{SAT}{Site Acceptance Test}
+\newacronym{sil}{SIL}{Safety Integrity Level}
+\newacronym{sls}{SLS}{Safe Limited Speed}
+\newacronym{smsr}{SMSR 2008}{Supply of Machinery (Safety) Regulations 2008}
+\newacronym{srcs}{SRCS}{Safety-Related Control System}
+\newacronym{srpcs}{SRP/CS}{Safety-Related Parts of Control Systems}
+\newacronym{te}{TE}{Thorough Examination}
+\newacronym{udl}{UDL}{Uniformly Distributed Load}
+\newacronym{ukca}{UKCA}{UK Conformity Assessed}
+\newacronym{vwl}{VWL}{Vacuum Wing Lifter}
+\newacronym{wll}{WLL}{Working Load Limit}
+\newacronym{weee}{WEEE}{Waste Electrical and Electronic Equipment Directive}
+\newacronym{fod}{FOD}{Foreign Object Debris}
+\newacronym{pcb}{PCB}{Printed Circuit Board}
+\newacronym{plc}{PLC}{Programmable Logic Controller}
+\newacronym{mcb}{MCB}{Miniature Circuit Breaker}
+\newacronym{ewc}{EWC}{European Waste Catalogue}
+\newacronym{coshh}{COSHH}{Control of Substances Hazardous to Health}
+\newacronym{tds}{TDS}{Technical Data Sheet}
+\newacronym{msds}{MSDS}{Material Safety Data Sheet}
+\newglossaryentry{UPS}{
+  name={UPS},
+  description={Uninterruptible Power Supply. A backup power system that provides continuous electrical power to critical components of the VWL, ensuring vacuum hold and controlled shutdown during mains loss or electrical disturbances}
+}
+
+
+
+
+% ============================
+% --- Glossary entries ---
+\newglossaryentry{S355}{
+  name={S355},
+  description={A high-strength structural steel with a minimum yield strength of \SI{355}{\mega\pascal}}
+}
+\newglossaryentry{LOLER}{
+  name={LOLER},
+  description={The Lifting Operations and Lifting Equipment Regulations 1998, a UK statutory instrument governing the safe use of lifting equipment}
+}
+\newglossaryentry{FAT160}{
+  name={FAT~160},
+  description={A fatigue detail category defined in Eurocode~3 (EN~1993-1-9) corresponding to a reference fatigue strength of 160~MPa at two million cycles}
+}
+\newglossaryentry{ATEX}{
+  name={ATEX},
+  description={A set of European Union directives (derived from the French \emph{ATmosphères EXplosibles}) covering equipment and protective systems intended for use in explosive atmospheres}
+}
+\newglossaryentry{PLd}{
+  name={Performance Level d (PL\,d)},
+  description={A reliability level defined in BS\,EN\,ISO\,13849-1 indicating that a safety-related control function provides a high degree of risk reduction, typically requiring a Category~2 or Category~3 architecture with diagnostic coverage sufficient to achieve a probability of dangerous failure per hour in the range of $10^{-6}$ to $<10^{-7}$. Commonly applied to machinery safety functions such as emergency stop, hold-to-run, and monitored speed control}
+}
+\newglossaryentry{EWCFull}{
+  name={European Waste Catalogue (EWC)},
+  description={A harmonised classification system for waste used across the UK and EU. 
+  Each waste type is assigned a six-digit code identifying its origin and hazard status. 
+  Codes marked with an asterisk (*) denote hazardous waste requiring controlled handling, transport, and disposal}
+}
+\newglossaryentry{COSHHfull}{
+  name={Control of Substances Hazardous to Health (COSHH)},
+  description={UK regulations requiring employers to assess, control, and monitor exposure to hazardous substances, including chemicals, fumes, dusts, vapours, and biological agents. COSHH governs risk assessment, safe handling, storage, PPE, and health surveillance}
+}
+\newglossaryentry{HoldToRun}{
+  name={Hold-to-Run (HTR)},
+  description={A control mode in which hazardous movement can only occur while an operator continuously actuates a designated control device, such as a pendant button or enabling switch. Releasing the control immediately stops the movement. Commonly used for precise positioning and risk reduction in accordance with BS EN ISO 13850 and BS EN ISO 12100}
+}
+\newglossaryentry{AI}{
+  name={AI},
+  description={Artificial Intelligence. A class of computational methods capable of pattern recognition, optimisation, or decision-making based on data inputs. The VWL does not employ AI or adaptive behaviour; all control logic is deterministic and validated under safety-related control principles}
+}
+\newglossaryentry{PESR}{
+  name={PESR (Pressure Equipment (Safety) Regulations 2016)},
+  description={The United Kingdom regulations governing the design, manufacture, conformity assessment, and safe installation of pressure equipment with a maximum allowable pressure greater than 0.5\,bar. PESR 2016 implement the essential safety requirements for pressure equipment placed on the UK market, including requirements for design integrity, materials, fabrication, testing, marking, documentation, and the prevention of hazards arising from pressure. These regulations apply to the vacuum reservoirs used on the VWL, which must not be modified, welded, or altered without formal re-assessment of conformity.}
+}
+\newglossaryentry{PSR2000}{
+  name={PSR 2000 (Pressure Systems Safety Regulations 2000)},
+  description={UK legislation governing the safe design, installation, operation, and maintenance of pressure systems containing steam, gases, or liquids under pressure. PSR 2000 sets mandatory duties for users and owners, including preparation and adherence to a Written Scheme of Examination (WSE), periodic inspection by a competent person, safe operating limits, and requirements for isolation, depressurisation, and signalling of hazards. For the VWL, PSR 2000 applies to the vacuum reservoirs and mandates a WSE and formal inspection regime.}
+}
+\newglossaryentry{WSE}{
+  name={Written Scheme of Examination (WSE)},
+  description={A mandatory document required under the Pressure Systems Safety Regulations 2000 (PSR 2000) for pressure systems containing relevant fluids. The WSE defines the safe operating limits, items to be examined, examination intervals, test methods, and competency requirements for inspection of pressure vessels and associated protective devices. For the VWL, the vacuum reservoirs must be examined in accordance with a WSE issued and approved by a competent person.}
+}
+
+% ============================

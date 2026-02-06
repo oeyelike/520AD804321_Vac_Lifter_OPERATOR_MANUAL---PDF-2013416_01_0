@@ -1,0 +1,10 @@
+% --- Table packages ---
+\usepackage{tabularx}    % Tables with flexible-width columns (X column type auto-stretches)
+\usepackage{array}       % Extended array/tabular functionality (e.g. >{\command} column specifiers)
+\usepackage{booktabs}    % Professional-quality horizontal rules (\toprule, \midrule, \bottomrule)
+\usepackage{longtable}   % Multipage tables (break automatically across pages)
+\usepackage{caption}     % Fine control of table/figure captions (font, spacing, labels)
+% ============================
+% --- Custom column types ---
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X} 
+% Define column type Y: like X (auto-stretch) but ragged-right instead of justified

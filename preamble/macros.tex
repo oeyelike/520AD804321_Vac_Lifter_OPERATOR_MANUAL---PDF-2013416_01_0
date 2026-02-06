@@ -1,0 +1,187 @@
+% --- Safety boxes (loaded styles; ensure \usepackage[most]{tcolorbox} is in preamble/packages.tex) ---
+% \usepackage[most]{tcolorbox} % (moved to packages) Provides tcolorbox environments for styled callouts
+\tcbset{sharp corners, colframe=black, boxrule=0.8pt, left=2mm, right=2mm, top=1mm, bottom=1mm} % Global style for all safety boxes
+\newtcolorbox{dangerbox}[1][]{colback=white,colframe=black,fonttitle=\bfseries,colbacktitle=isored,coltitle=white,title={\includegraphics[height=1em]{pictograms/ISO_7010_W001.png}\hspace{0.5em}DANGER},#1} % Red “DANGER” box
+\newtcolorbox{warningbox}[1][]{colback=white,colframe=black,fonttitle=\bfseries,colbacktitle=isoorange,coltitle=white,title={\includegraphics[height=1em]{pictograms/ISO_7010_W001.png}\hspace{0.5em}WARNING},#1} % Orange “WARNING” box
+\newtcolorbox{cautionbox}[1][]{colback=white,colframe=black,fonttitle=\bfseries,colbacktitle=isoyellow,coltitle=black,title={\includegraphics[height=1em]{pictograms/ISO_7010_W001.png}\hspace{0.5em}CAUTION},#1} % Yellow “CAUTION” box
+\newtcolorbox{noticebox}[1][]{ colback=white,colframe=black,fonttitle=\bfseries,colbacktitle=isoblue,coltitle=white,title={\includegraphics[height=1em]{pictograms/ISO_7010_M001.png}\hspace{0.5em}NOTICE},#1} % Blue “NOTICE” box (mandatory action)
+\newtcolorbox{safetybox}[1][]{ colback=white,colframe=black,fonttitle=\bfseries,colbacktitle=isogreen,coltitle=white,title={\includegraphics[height=1em]{pictograms/ISO_7010_M002.png}\hspace{0.5em}SAFETY INSTRUCTION},#1} % Green “SAFETY INSTRUCTION” box
+
+% ============================
+% --- Checklist item ---
+\newcommand{\checkitem}{\item[$\Box$]} % Checkbox-style list item for checklists
+%\section{Cover \& Identification}
+%This section ensures the manual is uniquely linked to the product, supplier, and applicable conformity markings.  
+%It provides traceability and compliance evidence for both regulatory bodies and Airbus stakeholders.
+%\begin{itemize}
+% \checkitem Include document title and product name (designation, make/model). — UKCA 1.7.4.2(b); EN 13155 7.2.1(b)
+%  \checkitem Include manufacturer full name and address (+ authorised rep if used). — UKCA 1.7.4.2(a); EN 13155 7.2.1(a)
+%  \checkitem State language: ``Original Instructions in English''. — UKCA 1.7.4.1(a–b)
+%  \checkitem Add document control (revision/date) and product identifiers (serial/series/type). — EN 13155 7.2.1(c–e)
+%  \checkitem Identify where conformity marks and labels are applied; reproduce artwork in Annex. — UKCA 1.7.3; EN 13155 7.2
+%  \checkitem \textbf{Airbus:} Provide Airbus project identifiers and placeholder: ``Approved by AIRBUS Maintenance prior to Final Acceptance''.
+% ============================
+
+%---------------- GENERATION OF THE FRONT COVER ----------------
+\newcommand{\makefrontcover}{% Builds the full title/cover page (logos, image, document table)
+  \begin{titlepage}
+    \pagestyle{empty}\thispagestyle{empty}% Suppress headers/footers on cover
+    \newgeometry{top=16mm,bottom=18mm,left=20mm,right=20mm} % Temporarily override margins for cover layout
+
+    % UKCA logo in top left corner
+    \noindent
+    \IfFileExists{pictograms/UKCA_LOGO.png}{
+      \includegraphics[height=14mm,keepaspectratio]{pictograms/UKCA_LOGO.png}%
+    }{\fbox{\strut UKCA}}% Fallback framed text
+    \hfill
+    {\large \textbf{TOOL NUMBER:\productDesignation}} % Product designation on the right (defined in layout.tex)
+    \vspace{0.1cm}
+
+    % Blue bar with centered EI logo
+    \begin{center}
+      \colorbox{primaryblue}{% Brand bar background
+        \parbox{\textwidth}{%
+          \vspace{0.6cm}%
+          \centering
+          \IfFileExists{images/EILogo.png}{% White EI logo if available
+            \textcolor{white}{\includegraphics[height=13mm,keepaspectratio]{images/EILogo.png}}%
+          }{\textcolor{white}{\Large\textbf{ELECTROIMPACT}}}% Fallback text logo
+          \vspace{0.6cm}%
+        }%
+      }%
+    \end{center}
+    \vspace{0.2cm}
+
+    % Main title block in grey
+    \begin{center}
+      {\LARGE \textbf{\productName}}\par\vspace{0.1cm} % Product name
+      {\Large \textbf{\documentTitle}}\par\vspace{0.1cm} % Document title (e.g., User Manual)
+      \begin{figure}[htbp] % Product image
+        \centering
+        \includegraphics[width=0.5\textwidth]{images/NEW_VAC_LIFTER_ISO.png} % Picture of product
+        \label{fig:vac_lifter}
+      \end{figure}
+      \colorbox{lightgray}{\parbox{0.4\textwidth}{\centering\small\bfseries \languageStatement}} % “Original Instructions…” banner
+    \end{center}
+    \vspace{0.1cm}
+
+    % Manufacturer info block (left text + right pictogram)
+    \noindent
+    \begingroup
+      \setlength{\fboxsep}{6pt}% Padding inside grey box
+      \colorbox{lightgray}{%
+        \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+          \hspace{0.8cm}%
+          \begin{minipage}[c]{0.72\linewidth} % Left: company details
+            \vspace{0.2cm}%
+            {\footnotesize \textbf{\manufacturerName}}\\[-0.1em]
+            {\footnotesize \manufacturerAddress}%
+            \if\relax\detokenize{\authorisedRep}\relax\else % Optional authorised representative line
+              \vspace{0.1em}\\[-0.1em]
+            \fi
+            \vspace{0.2cm}%
+          \end{minipage}%
+          \hfill
+          \begin{minipage}[c]{0.20\linewidth} % Right: ISO 7010 pictogram + hint
+            \centering
+            \includegraphics[height=2.2cm]{pictograms/ISO_7010_M002.png}\\[0.4em]
+            {\scriptsize For safe and proper use,\\
+            follow these instructions.\\
+            Keep for future reference.}
+          \end{minipage}%
+        }%
+      }%
+    \endgroup
+
+    \vspace{0.1cm}
+
+    % Document control / product identification table
+    {\color{primaryblue}\bfseries DOCUMENT CONTROL \& PRODUCT IDENTIFICATION}\\[0.1em]
+    \vspace{0.1cm}
+    {\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{8pt}% Tighter but legible table spacing
+    \noindent\begin{tabularx}{\linewidth}{|>{\bfseries}l|Y|} % 2-col table; left labels bold, right flexible
+      \hline
+      \rowcolor{lightgray} \multicolumn{2}{|c|}{\textbf{Document Information}} \\ \hline
+      Revision & \documentRevision \\ \hline
+      \rowcolor{lightgray} Date & \today \\ \hline
+      Document No. & \documentCode \\ \hline
+      \rowcolor{lightgray} Author & Martyn Smith \\ \hline
+      \multicolumn{2}{|c|}{\textbf{Product Information}} \\ \hline 
+      \rowcolor{lightgray} Designation (Make/Model) & \productDesignation\ — \productName \\ \hline %(defined in layout.tex)
+      Series / Type & \series; \typeid \\ \hline
+      \rowcolor{lightgray} Serial & \serial \\ \hline
+    \end{tabularx}}
+
+    % Footer note on cover
+    \textcolor{accentblue}{\rule{\textwidth}{1.1pt}}\\[-0.2em] % Thin accent rule
+    {\scriptsize \textbf{Important:} This manual forms part of the machinery. Keep with the product.}
+
+    \restoregeometry % Restore normal margins after the cover
+  \end{titlepage}
+}% end \makefrontcover
+% ============================
+% --- Tight Table of Contents (avoids parskip + 1.5 spacing) ---
+\newcommand{\tighttoc}{% Compact TOC with normal spacing despite \onehalfspacing
+  \clearpage
+  \thispagestyle{plain}% Use the 'plain' page style for TOC page
+  \begingroup
+    \setlength{\parskip}{1pt}% Reduce paragraph spacing inside TOC
+    \setstretch{1.0}% Set single-ish spacing for TOC
+    \tableofcontents
+  \endgroup
+  \clearpage
+}% end \tighttoc
+
+% --- Pictogram size control ---
+\newlength{\PictogramSize}
+\setlength{\PictogramSize}{1.0cm} % Default pictogram height (for reference)
+
+% --- Pictogram inclusion command ---
+% Usage:
+%   \picto{ISO_7010_W012.png}        % 1.0 cm high (default)
+%   \picto[1.5]{ISO_7010_M002.png}   % 1.5 cm high
+\newcommand{\picto}[2][1.0]{%
+  \includegraphics[height=#1cm]{pictograms/#2}%
+}
+
+% ============================
+% ----- Cross-referencing commands -----
+\newcommand{\fullref}[1]{\hyperref[#1]{Section~\ref*{#1} (page~\pageref*{#1})}}
+% ============================
+% \newcommand{\checkmark}{\ding{51}}  % 51 = ✓ symbol from pifont
+% ============================
+% % ============================================================
+% INDEXING MACROS
+% ============================================================
+
+% --- Personnel roles (Operators, Maintenance Technicians, Competent Persons) ---
+\newcommand{\idxRole}[1]{\index{Personnel roles!#1}}
+
+% --- Safety message types (NOTICE, SAFETY INSTRUCTION, DANGER, WARNING, CAUTION) ---
+\newcommand{\idxSafetyMessage}[1]{\index{Safety messages!#1}}
+
+% --- Manuals / documents (Operator Manual, Maintenance Manual, LOLER records, etc.) ---
+\newcommand{\idxManual}[1]{\index{Manuals and documents!#1}}
+
+% --- Standards and regulations (BS EN, LOLER, SMSR, ISO 12100, etc.) ---
+\newcommand{\idxStandard}[1]{\index{Standards and regulations!#1}}
+
+% --- Control functions / SRCS (Emergency Stop, Hold-to-run, Mode selection, etc.) ---
+\newcommand{\idxControl}[1]{\index{Control functions!#1}}
+
+% --- Operational / functional activities (pre-use checks, emergency lowering, LOTO, etc.) ---
+\newcommand{\idxFunction}[1]{\index{Functions and procedures!#1}}
+
+% --- Components (vacuum cups, reservoirs, pumps, valves, storage columns, etc.) ---
+\newcommand{\idxComponent}[1]{\index{Components!#1}}
+
+% --- Safety / hazard topics (pressurised equipment, hot surfaces, etc.) ---
+\newcommand{\idxSafety}[1]{\index{Safety topics!#1}}
+
+% --- Suppliers (Abbott, ANVER, etc.) ---
+\newcommand{\idxSupplier}[1]{\index{Suppliers!#1}}
+
+% ============================================================
+% END OF INDEXING MACROS
+% ============================================================
+

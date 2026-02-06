@@ -1,0 +1,46 @@
+\newpage
+% --- Annex: Circuit Diagrams ---
+\section{Circuit Diagrams}\label{ann:circuitdiagrams}
+% Short intro paragraph
+This annex contains the electrical and pneumatic circuit diagrams for the Vacuum Wing Lifter.
+They provide essential reference for installation, troubleshooting, and maintenance.
+% ============================
+\subsection{Main electrical circuit diagram}
+% figure environment for a diagram
+\begin{figure}[H]
+  \centering
+  \includegraphics[angle=90,width=0.8\textwidth]{images/circuit_diagram_main.png} % replace with your filename
+  \caption{Main electrical circuit diagram}
+  \label{fig:circuit_diagram_main}
+\end{figure}
+% ============================
+\subsection{Pneumatic control circuit}
+% multiple diagrams
+\begin{figure}[H]
+  \centering
+  \includegraphics[angle=90,width=0.8\textwidth]{images/pneumatic_diagram.png}
+  \caption{Pneumatic control circuit}
+  \label{fig:pneumatic_diagram}
+\end{figure}
+% ============================
+% Optional table for signal references
+\newpage
+\begin{longtable}{@{}lll@{}}
+\toprule
+\rowcolor{blue!15}
+\textbf{Signal Ref.} & \textbf{Description} & \textbf{Notes} \\
+\midrule
+\endfirsthead
+
+\toprule
+\rowcolor{blue!15}
+\textbf{Signal Ref.} & \textbf{Description} & \textbf{Notes} \\
+\midrule
+\endhead
+
+E1 & Emergency stop circuit & Safety-rated contactor loop \\
+S1 & Limit switch (upper) & Prevents over-travel \\
+V1 & Pneumatic valve (vacuum generation) & 24V DC coil \\
+\bottomrule
+\end{longtable}
+

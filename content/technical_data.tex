@@ -1,0 +1,156 @@
+\newpage
+\section{Technical Data and Reference Information}\idxManual{Operator Manual!Technical data}
+\label{sec:techdata}
+
+\begin{itemize}
+  \item \textbf{Working Load Limit (WLL):} \SI{5146}{kg}.\index{WLL (Working Load Limit)}
+  \item \textbf{Self weight:} approximately \SI{2.7}{t}.
+  \item \textbf{Vacuum system:} twin redundant circuits\idxComponent{Vacuum circuit} with local generators providing a 
+        minimum hold time of \SI{5}{minutes} following power loss\idxComponent{Vacuum hold time}, 
+        ensuring safe load retention.
+  \item \textbf{Electrical supply:} 400 VAC, 16 A, 3-phase (KONE crane supply)\idxComponent{Electrical supply}.
+  \item \textbf{Degree of protection:} IP54\idxStandard{IP rating!IP54} (dust-protected and splash-resistant).
+  \item \textbf{Overall length:} \SI{10.41}{m}.
+  \item \textbf{Overall width:} \SI{1.85}{m}.
+  \item \textbf{Overall height:} \SI{1.36}{m}.
+  \item \textbf{Control interface:} HBC Micron 5 pendant\idxControl{Pendant} with hold-to-run\idxControl{Hold-to-run} 
+        and integrated emergency stop\idxControl{Emergency Stop}.
+  \item \textbf{Storage interface:} Anchored towers\idxComponent{Storage tower}; beam seating heights \SI{1107}{mm} and \SI{1917}{mm}.
+\end{itemize}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{images/OVERALL_DIMENSIONS.png}
+    \caption{Vacuum Wing Lifter – Overall Dimensions}\index{Vacuum Wing Lifter (VWL)!Overall dimensions}
+    \label{fig:vac_lifter_dimensions}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\subsection{Operating Ranges}\idxManual{Operator Manual!Operating ranges}
+\label{sec:operatingranges}
+\begin{itemize}
+  \item Horizontal lifting only – no intentional tilt or rotation\idxComponent{Horizontal lifting}.
+  \item The wing’s centre of gravity must remain within the pad-layout envelope\idxComponent{Pad layout envelope} (see GA drawing, Annex A).
+  \item No lifting of asymmetrical or unbalanced loads outside the published envelope.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\subsection{Environmental Limits}\idxManual{Operator Manual!Environmental limits}
+\label{sec:environmental}
+The VWL\index{Vacuum Wing Lifter (VWL)} is designed for use exclusively in controlled indoor industrial environments.
+Operation outside these limits may cause degraded performance or unsafe conditions.
+
+\begin{itemize}
+  \item \textbf{Operating temperature:} \SIrange{0}{40}{\degreeCelsius}.
+  \item \textbf{Relative humidity:} up to 95\% non-condensing.
+  \item \textbf{Altitude:} up to \SI{1000}{m} ASL.
+  \item \textbf{Atmosphere:} clean, dry air free of flammable, explosive, or corrosive gases.
+  \item \textbf{Environment:} indoor use only – not suitable for outdoor, wet, or ATEX-classified areas\idxStandard{ATEX}.
+  \item \textbf{Vacuum-pump reference:} Orion KRF15A–40A\idxComponent{Vacuum pump}, environmental limits per supplier documentation (see Annex \ref{tab:supplier_manuals}).
+\end{itemize}
+
+\begin{noticebox}
+\mbox{E}xposure to rain, oil mist, solvents, or conductive dust will damage electrical and vacuum components\idxComponent{Electrical system}\idxComponent{Vacuum system}.  
+Always operate the VWL within the specified environmental limits.
+\end{noticebox}
+
+% ---------------------------------------------------------------------------
+\subsection{Markings and Labels}\idxManual{Operator Manual!Markings and labels}
+\label{sec:labels}
+\begin{itemize}
+  \item \textbf{Identification plate:} includes manufacturer, serial number, year of construction, and WLL\index{WLL (Working Load Limit)}.
+  \item \textbf{WLL markings:} stamped/engraved on the beam web\idxComponent{Main beam}, visible to the operator.
+  \item \textbf{Safety pictograms:} “No Riding,” “No Climbing,” “Wear PPE”\index{PPE requirements}, affixed to beam ends and towers.
+  \item \textbf{Electrical rating label:} affixed adjacent to the power-input junction box\idxComponent{Power connector}.
+\end{itemize}
+
+\begin{noticebox}
+\mbox{A}ll plates and pictograms must remain legible and intact\idxSafetyMessage{NOTICE}.  
+Replace any damaged or missing labels immediately.
+\end{noticebox}
+
+% ---------------------------------------------------------------------------
+\subsection{Noise and Emissions}\idxManual{Operator Manual!Noise and emissions}
+\label{sec:noise}
+Noise levels were measured in accordance with ISO 11201\idxStandard{ISO 11201}.
+
+\begin{itemize}
+  \item Ambient background: \SI{65}{dB(A)}
+  \item Emission sound-pressure level at \SI{1}{m}: \SI{70}{dB(A)}
+  \item Acoustic alarm level at \SI{1}{m}: \SI{75}{dB(A)}\idxComponent{Alarm system}
+  \item Measurement uncertainty: ± \SI{2}{dB(A)}
+\end{itemize}
+
+\begin{noticebox}
+\mbox{N}oise values may vary depending on site acoustics and other machinery\idxSafetyMessage{NOTICE}.
+\end{noticebox}
+
+\begin{warningbox}
+\mbox{O}peration must cease immediately if a vacuum-loss alarm activates\idxSafetyMessage{WARNING}.  
+Audible and visual alarms are mandatory safety functions\idxComponent{Alarm system}.
+\end{warningbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Lifting Accessories Supplied}\idxManual{Operator Manual!Lifting accessories}
+\label{sec:supplied}
+\begin{longtable}{p{0.3\linewidth} p{0.35\linewidth} p{0.3\linewidth}}
+\hline
+\rowcolor{blue!15}
+\textbf{Accessory} & \textbf{Essential Characteristics} & \textbf{Certification / ID} \\
+\hline
+Lifting slings & Polyester round-slings, WLL $\geq$ \SI{6}{t}, length per GA drawing & CE / UKCA marked\idxStandard{UKCA}\idxStandard{CE marking}, Test Cert Annex~E \\
+\hline
+Shackles & Alloy-steel bow shackles, pin-locked, WLL $\geq$ \SI{6}{t} & CE / UKCA marked, Test Cert Annex~E \\
+\hline
+Storage towers & Anchored steel frames\idxComponent{Storage tower}, seating heights \SI{1107}{mm} / \SI{1917}{mm} & Electroimpact Part No.~UKxxxx-xx \\
+\hline
+Protective pad covers & PU covers fitted during storage to protect pad faces\idxComponent{Vacuum pad} & Electroimpact Part No.~UKxxxx-xx \\
+\hline
+\end{longtable}
+
+% ---------------------------------------------------------------------------
+\subsection{Accessory Safe-Use Characteristics}\idxManual{Operator Manual!Accessory safe-use}
+\label{sec:accessory}
+\begin{itemize}
+  \item \textbf{Slings:} max included angle $120^\circ$; inspect for cuts or abrasion before use\idxComponent{Lifting sling}.
+  \item \textbf{Shackles:} pins fully engaged; straight-line loading only\idxComponent{Shackle}.
+  \item \textbf{Vacuum pads:} use only on clean, smooth wing surfaces; not for oily or coated finishes\idxComponent{Vacuum pad}.  
+        Replace seals when wear-indicator groove is no longer visible\idxComponent{Vacuum pad seal}.
+\end{itemize}
+
+\noindent\textit{All accessory certificates and inspection records are provided in Annex E}\idxManual{Operator Manual!Annexes}.
+
+% ---------------------------------------------------------------------------
+\subsection{Lifting of Persons}\idxManual{Operator Manual!Prohibited actions!Lifting of persons}
+\label{sec:liftingofpersons}
+The VWL is strictly \textbf{prohibited} from lifting, supporting, or transporting persons under any circumstances.
+
+\begin{dangerbox}
+\mbox{L}ifting of persons is prohibited under LOLER Reg.~7(e)\idxStandard{LOLER}.  
+Serious injury or death will occur\idxSafetyMessage{DANGER}.
+\end{dangerbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Airbus Asset Identification}\idxManual{Operator Manual!Asset identification}
+\label{sec:assettags}
+The VWL is identified with an Electroimpact reference number\idxComponent{Asset ID} and cross-referenced to Airbus asset IDs\idxStandard{Airbus asset registers} in the General Arrangement drawing and the site asset register.  
+This ensures traceability of inspection, certification, and LOLER records\idxStandard{LOLER}.
+
+
+% ---------------------------------------------------------------------------
+% Section Requirements Summary (editorial notes only):
+% - Noise/emission data: UK SMSR 1.7.4.2(u)
+% - Environmental limits: EN 13155 §7.1.1(j); BS EN 60204-1 §4.4.2
+% - Marking/label info: EN 13155 §7.2.1–7.2.3; SMSR 1.7.4.2(g)
+% - Accessories and safe-use data: LOLER Reg.7(a–c)
+% - Prohibition on lifting persons: LOLER Reg.7(e)
+% ---------------------------------------------------------------------------
+% ============================
+%  Section Requirements:
+% Provide WLL and any configuration-dependent ratings (single/double circuit, deration). — EN 13155 §7.1.2; LOLER Reg. 7
+% Declare mass, CoG of the VWL, and main dimensions relevant to use. — UKCA 1.7.4.2(a); EN 13155
+% State power supply data (voltage, current, frequency, protection class, IP rating). — EN 60204-1 §4–5
+% Detail vacuum performance (target pressure range, minimum holding time, alarm set-points). — EN 13155 Annex B
+% Specify environmental ratings (temperature range, duty cycle, noise emission if relevant). — UKCA 1.5.8; 1.7.4.2(u)
+% Include reference to conformity standards and edition years. — UKCA Declaration; Airbus doc standard
+% ============================

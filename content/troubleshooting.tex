@@ -1,0 +1,127 @@
+\newpage
+\section{Troubleshooting}\idxManual{Troubleshooting}\idxManual{Operator Manual!Troubleshooting}
+\label{sec:troubleshooting}
+
+This section assists trained personnel\idxRole{Operator} in diagnosing common faults and applying basic corrective measures.  
+If the fault cannot be rectified safely, \textbf{withdraw the Vacuum Wing Lifter (VWL)\idxComponent{Vacuum Wing Lifter}} from service and notify maintenance\idxRole{Maintenance Technician}.
+
+% ---------------------------------------------------------------------------
+\subsection{Fault Table}\idxManual{Troubleshooting!Fault table}
+\label{subsec:faulttable}
+
+The following table lists typical operating faults, likely causes, and corrective actions permitted at operator level\idxRole{Operator}.  
+All electrical or pneumatic work must be performed by authorised maintenance staff\idxRole{Maintenance Technician}.
+
+\begin{longtable}{
+  >{\raggedright\arraybackslash}p{0.25\linewidth}
+  >{\raggedright\arraybackslash}p{0.35\linewidth}
+  >{\raggedright\arraybackslash}p{0.35\linewidth}}
+\caption{Troubleshooting Guide for Operator-Level Faults\idxManual{Troubleshooting!Guide}} 
+\label{tab:troubleshooting} \\[4pt]
+\toprule
+\rowcolor{blue!15}
+\textbf{Symptom} & \textbf{Possible Cause} & \textbf{Corrective Action \newline(Operator Scope)} \\
+\midrule
+\endfirsthead
+
+\toprule
+\rowcolor{blue!15}
+\textbf{Symptom} & \textbf{Possible Cause} & \textbf{Corrective Action \newline(Operator Scope)} \\
+\midrule
+\endhead
+
+Vacuum will not build\idxComponent{Vacuum system} &
+Hose disconnected or damaged\idxComponent{Vacuum hose} \newline
+Pad faces contaminated\idxComponent{Vacuum pad} \newline
+Vacuum generator not energised\idxComponent{Vacuum pump} &
+Isolate power\idxComponent{Electrical supply} before inspection. \newline
+Inspect/reconnect hoses. \newline
+Clean pad faces. \newline
+Verify control system\idxControl{Pendant} and generator running. \\[8pt]
+\midrule
+
+Vacuum drops during lift\idxComponent{Vacuum system} &
+Leak in hose or manifold\idxComponent{Manifold} \newline
+Pad seal worn or contaminated\idxComponent{Pad seal} &
+Isolate affected circuit\idxComponent{Vacuum circuit} and inspect. \newline
+Clean pad faces; if unresolved, withdraw from service and call maintenance\idxRole{Maintenance Technician}. \\[8pt]
+\midrule
+
+Alarm sounds during operation\idxComponent{Alarm system} &
+Vacuum pressure below safe limit\idxComponent{Vacuum gauge} \newline
+Blocked/leaking pad face\idxComponent{Vacuum pad} &
+Stop lift immediately. \newline
+Lower load to a stable surface. \newline
+Inspect sealing and hose connections. \newline
+Resume only after both circuits reach safe pressure. \\[8pt]
+\midrule
+
+Emergency-stop does not reset\idxControl{Emergency Stop} &
+Pendant fault\idxControl{Pendant} \newline
+Loose wiring or connector issue\idxComponent{Electrical system} &
+Check E-stop button is fully released. \newline
+If unresolved, isolate power and inform maintenance\idxRole{Maintenance Technician}. \newline
+Do not bypass. \\[8pt]
+\midrule
+
+Unusual noise or vibration\idxComponent{Mechanical system} &
+Loose fastener \newline
+Pad bracket misalignment\idxComponent{Pad bracket} \newline
+Bearing/coupling wear\idxComponent{Coupling} &
+Stop operation and lower load safely. \newline
+Check external fasteners and brackets. \newline
+If wear suspected, withdraw from service. \\[8pt]
+\midrule
+
+Vacuum gauge reads erratically\idxComponent{Vacuum gauge} &
+Faulty gauge or sensor\idxComponent{Pressure sensor} \newline
+Electrical interference\idxComponent{Electrical system} &
+Check connectors for moisture. \newline
+Cycle power. \newline
+If erratic readings persist, request maintenance inspection. \\[8pt]
+\bottomrule
+\end{longtable}
+
+% ---------------------------------------------------------------------------
+\subsection{Response to Alarms}\idxManual{Troubleshooting!Alarms}\idxControl{Alarm system}
+\label{subsec:alarms}
+
+When any alarm activates\idxComponent{Alarm system}:
+\begin{enumerate}
+  \item Stop all lifting or movement immediately.  
+  \item Lower the load to the nearest stable surface\idxComponent{Support cradle}.  
+  \item Identify and correct the cause before resuming operation.  
+\end{enumerate}
+
+\begin{dangerbox}
+\idxSafetyMessage{DANGER}
+\mbox{N}ever continue lifting when a vacuum or alarm warning is active.  
+Ignoring alarms will lead to sudden load release.
+\end{dangerbox}
+
+% ---------------------------------------------------------------------------
+\subsection{Safe Release of Stuck Vacuum Pads}\idxManual{Troubleshooting!Stuck pads}\idxComponent{Vacuum pad}
+\label{subsec:unblocking}
+
+If a vacuum pad remains attached after vacuum release:
+\begin{enumerate}
+  \item Ensure wing is fully supported by trolley or support fixture\idxComponent{Support cradle}.  
+  \item Briefly re-energise vacuum generator\idxComponent{Vacuum pump}, then release again.  
+  \item If still attached, apply light manual pressure to break the seal\idxComponent{Vacuum pad}.  
+  \item Never use tools or force.  
+\end{enumerate}
+
+\begin{warningbox}
+\idxSafetyMessage{WARNING}
+\mbox{D}o not strike or pry vacuum pads.  
+Seal damage will compromise future lifting operations.
+\end{warningbox}
+
+
+% ---------------------------------------------------------------------------
+% Section Compliance Notes:
+% - EN 13155 §7.1.2.2(b): Instructions for detecting faults and releasing pads.
+% - UK SMSR 1.7.4.2(q): Information for safe troubleshooting and fault response.
+% - BS EN 60204-1 §17.8: Isolation before investigation of faults.
+% ---------------------------------------------------------------------------
+

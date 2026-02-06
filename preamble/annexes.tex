@@ -1,0 +1,32 @@
+% --- Annex numbering + heading style (robust ToC + intro) ---
+\newcommand{\startannexes}{%
+  \clearpage
+  % Unnumbered parent heading in the document + TOC entry
+  \section*{Annexes}%
+  \addcontentsline{toc}{section}{Annexes}%
+  This section provides supporting evidence, reference materials, and compliance documentation.\par
+  All annexes are cross-referenced from the main text.\par\vspace{0.5\baselineskip}%
+
+  % Switch to appendix (A, B, C …) and set formats
+  \appendix
+
+  % Section numbering (A, B, C...)
+  \renewcommand{\thesection}{\Alph{section}}%
+  \renewcommand{\thesubsection}{\thesection.\arabic{subsection}}%
+
+  % Hyperref anchors
+  \renewcommand{\theHsection}{annex.\Alph{section}}%
+  \renewcommand{\theHsubsection}{annex.\Alph{section}.\arabic{subsection}}%
+
+  % Section heading format: "Annex A – Title"
+  \titleformat{\section}%
+    {\normalfont\Large\bfseries}%
+    {Annex~\thesection\enskip\textendash}%
+    {0.75em}%
+    {}%
+
+  % ToC formatting from this point onward (affects only later entries)
+  \addtocontents{toc}{\protect\renewcommand{\protect\cftsecpresnum}{Annex~}}%
+  \addtocontents{toc}{\protect\renewcommand{\protect\cftsecaftersnum}{\enspace--\enspace}}%
+  \addtocontents{toc}{\protect\setlength{\protect\cftsecnumwidth}{5em}}%
+}

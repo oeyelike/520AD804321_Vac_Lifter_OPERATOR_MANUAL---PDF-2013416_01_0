@@ -1,0 +1,53 @@
+% --- Page header/footer layout & document metadata ---
+% (All required packages are assumed loaded in preamble/packages.tex)
+% ============================
+
+
+% --- Dimensions for header/footer blocks ---
+\setlength{\headheight}{8mm} % Height reserved for header (increase if Overleaf warns)
+\setlength{\headsep}{4mm}    % Gap between header and body text
+\setlength{\footskip}{9mm}   % Gap from bottom of text to baseline of footer
+% ============================
+% --- Document metadata (used on cover and running headers) ---
+\newcommand{\productDesignation}{520AD804321D}       % Product designation / model
+\newcommand{\productName}{R75 WEST EQUIPPING WING VACUUM LIFTER}     % Product name
+\newcommand{\productShort}{Vacuum Lifter}     % Short Product name
+\newcommand{\documentTitle}{Operator Manual}          % Document title (e.g., User Manual)
+\newcommand{\documentCode}{PDF-2013416}           % Internal document number/code
+\newcommand{\documentRevision}{001}               % Revision identifier
+\newcommand{\languageStatement}{Original Instructions in English} % 82079-1 language note
+\newcommand{\manufacturerName}{Electroimpact UK Ltd} % Manufacturer legal name
+\newcommand{\manufacturerAddress}{Electroimpact Technology Park,\\Manor Lane \\ Hawarden \\ Flintshire, CH5 3ST,\\United Kingdom} % Postal address
+\newcommand{\authorisedRep}{}                     % Authorised representative (leave blank if N/A)
+% Additional product identifiers used on the cover page
+\newcommand{\series}{Series: UK1027}                 % e.g., Series identifier
+\newcommand{\typeid}{Type: 82}                       % e.g., Type ID
+\newcommand{\serial}{Serial No.: (to be completed)}  % serial placeholder
+% --- Header logo macro (falls back to text if logo file absent) ---
+\newcommand{\headerlogo}{%
+  \IfFileExists{images/EILogo.png}{\includegraphics[height=4mm]{images/EILogo.png}}{\textbf{ELECTROIMPACT}}%
+}
+% ============================
+% --- Fancy header/footer definitions ---
+\pagestyle{fancy}                 % Activate fancyhdr for normal pages
+\fancyhead{} \fancyfoot{}         % Clear existing header/footer fields
+
+% --- Header ---
+\fancyhead[L]{\headerlogo}        % LEFT header: company logo
+\fancyhead[R]{\small \ \productDesignation \space - \productShort\ — \documentTitle} % RIGHT header: running ID
+
+% --- Footer ---
+\fancyfoot[L]{Printed: \today}% LEFT: print date
+\fancyfoot[C]{\documentCode \space  -    REV\documentRevision} % CENTER: document number and revision
+\fancyfoot[R]{Page \thepage\ of \pageref{LastPage}}% RIGHT: page numbering
+\renewcommand{\footrulewidth}{0.4pt} % Thin rule above footer
+
+% --- 'plain' style (for TOC, title pages, etc.) ---
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[L]{Printed \today}%
+  \fancyfoot[C] {\documentCode   - REV\documentRevision} %
+  \fancyfoot[R]{Page \thepage\ of \pageref{LastPage}}%
+  \renewcommand{\footrulewidth}{0.4pt}%
+}
+
